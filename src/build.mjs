@@ -35,7 +35,7 @@ const fontCSS = rel => [['Oswald', 'oswald', 500, 'normal'], ['Oswald', 'oswald'
 function head({ title, desc, rel, canonical, ogImage }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${canonical}"><meta name="theme-color" content="#f4f0e8">
+<link rel="canonical" href="${canonical}"><meta name="theme-color" content="#f7f6f2">
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}"><meta property="og:image" content="${ogImage}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${rel}favicon.svg" type="image/svg+xml">

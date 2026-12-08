@@ -9,7 +9,7 @@ Revised brief (8 Dec 2026). Replaces the generic "Signature" prompt. Approved by
 | Repository | **New repo**, working name `career-atlas` → `https://barisparlatangiller.github.io/career-atlas/` (Bars creates the empty repo) |
 | Languages | **English + German**, switched in place by a toggle. **No separate URLs** per language. Choice remembered per visitor. |
 | Positioning | Whole person: professional + academic history **and** projects, portfolio-style. Featured projects up front, full archive behind. |
-| Visual identity | **Portfolio 2027** (Urban Systems & Spatial Intelligence): paper, Oswald + Newsreader + DM Sans/Mono, sage/slate/sand per section I/II/III, terracotta home base. Direction D. |
+| Visual identity | **Portfolio 2027** (Urban Systems & Spatial Intelligence): Portfolio 2027 layout & type; colour changed to "Ink & paper" (near-monochrome + terracotta accent) on 8 Dec 2026. |
 | Signature visual | A **career atlas**: a custom-styled map where every job, study place, project and award sits where it happened. Not a 3D sculpture. |
 | Source of truth | `content/career.json` — every visible fact comes from this one file. Adding a project = adding one entry. |
 | Stack | Static **Astro**, **MapLibre GL** (own style, no paid tiles/keys), CSS-first motion, GSAP ScrollTrigger only for the atlas sequence. No Three.js, no React unless an island truly needs it. |

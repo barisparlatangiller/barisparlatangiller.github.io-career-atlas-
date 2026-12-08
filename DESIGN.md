@@ -16,20 +16,16 @@ Chosen over three alternatives (A Atlas Plate, B Night Survey, C Editorial Chapt
 Self-hosted WOFF2, Latin + Latin-Extended subsets (Turkish characters ş ı ğ İ), `font-display: swap`, only Oswald 600 preloaded.
 Scale: H1 `clamp(46px, 5.4vw, 90px)`, H2 `clamp(40px, 4.4vw, 72px)`, body 16 px, line-height 1.6.
 
-## Colour tokens
+## Colour tokens — "Ink & paper" (chosen by Bars, 8 Dec 2026)
+Near-monochrome so the project images carry the colour; one accent.
 | Token | Hex | Meaning |
 |---|---|---|
-| `--paper` | #f4f0e8 | Page ground |
-| `--paper-2` | #ebe5d9 | Other countries, image placeholders |
-| `--ink` | #23241f | Text, rules, workplaces |
-| `--muted` | #5f5e56 | Secondary text (≥ 4.5:1 on paper) |
-| `--sage` / `--sage-l` | #6f7f5d / #8a9a77 | Section I · Professional, countries of practice |
-| `--forest` | #4f5f4a | Leadership, ASP countries, primary button |
-| `--slate` | #5f7888 | Section II · Geospatial intelligence |
-| `--sand` / `--sand-l` | #a88d6d / #d8c4ad | Section III · Competitions, competition countries, education |
-| `--home` | #c4532a | Home base (Frankfurt), consulting, focus ring |
-
-One signal colour (terracotta) only for "home/consulting" and focus.
+| `--paper` | #f7f6f2 | Page ground |
+| `--paper-2` / `--paper-3` | #e9e7e1 / #dcd9d1 | Other countries, placeholders |
+| `--ink` | #151515 | Text, rules, workplaces, section I, primary button |
+| `--muted` | #5c5b57 | Secondary text (≥ 4.5:1) |
+| `--g1 … --g5` | #3d3c39 · #6b6a66 · #9c9890 · #bdb9b0 · #dedad2 | Greys: map layers (PP/GI/DC), countries, Gantt |
+| `--accent` / `--accent-t` | #d2461f / #b53a17 | Home base, consulting, statement, mottos, focus ring (text uses `-t`) |
 
 ## Grid & spacing
 Max width 1440 px; side margin `clamp(20px, 3.6vw, 56px)`. Sections separated by a 1 px ink rule and 96 px bottom space. Hero 5/7 split; works index 220 px label column + auto-fill grid (min 220 px). Hairline rules, no shadows, radius only on tags.
