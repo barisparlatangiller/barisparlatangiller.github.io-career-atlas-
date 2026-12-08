@@ -126,8 +126,8 @@
       {
         "n": "ISOCARP",
         "label": {
-          "en": "Award for the Baku 2040 Masterplan",
-          "de": "Award für den Masterplan Baku 2040"
+          "en": "Award for the Baku 2040 Masterplan, as part of the Albert Speer + Partner team",
+          "de": "Award für den Masterplan Baku 2040, als Teil des Teams von Albert Speer + Partner"
         }
       }
     ]
@@ -544,10 +544,10 @@
     {
       "id": "beb",
       "org": "BEB Development Agency",
-      "place": "Turkey",
+      "place": "İzmir, Türkiye",
       "coords": [
-        40.1885,
-        29.061
+        38.4237,
+        27.1428
       ],
       "country": "TR",
       "from": "2018-02",
@@ -566,7 +566,7 @@
         "gis",
         "planning"
       ],
-      "status": "LOCATION: CVs say 'Izmir'; BEB agency is Bursa–Eskişehir–Bilecik – confirm where you were based"
+      "status": "Place as stated in all CVs (İzmir); confirm"
     }
   ],
   "education": [
@@ -695,12 +695,21 @@
         "board": "images/pp01-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "role": {
+          "en": "Senior GIS Expert – Urban Planner at mahl.gebhard.konzepte (10/2024–05/2025). Led the GIS and analytical workstream: analysis maps, indicators, map packages and 3D outputs for design development.",
+          "de": "Senior GIS-Experte – Stadtplaner bei mahl.gebhard.konzepte (10/2024–05/2025). Leitung des GIS- und Analyse-Arbeitspakets: Analysekarten, Indikatoren, Kartenpakete und 3D-Darstellungen für die Entwurfsentwicklung."
+        },
+        "lead": {
+          "en": "How green is the town, who can reach it, and where does it heat up? A town-wide strengths–weaknesses analysis that leads, step by step, to concrete measures in the street.",
+          "de": "Wie grün ist die Stadt, wer erreicht das Grün, und wo heizt sie sich auf? Eine stadtweite Stärken-Schwächen-Analyse, die Schritt für Schritt zu konkreten Maßnahmen im Straßenraum führt."
+        },
+        "overview": {
+          "en": "Pflege- und Entwicklungskonzept (PEK) for the town of Unterschleißheim, north of Munich. The open-space system was analysed for the whole municipality at 1:20,000; focus areas such as Carl-von-Linde-Straße then locate tree planting, unsealing and new green space.",
+          "de": "Pflege- und Entwicklungskonzept (PEK) für die Stadt Unterschleißheim nördlich von München. Das Freiraumsystem wurde für das gesamte Stadtgebiet im Maßstab 1:20.000 analysiert; Fokusbereiche wie die Carl-von-Linde-Straße verorten anschließend Baumpflanzungen, Entsiegelung und neue Grünflächen."
+        },
+        "source": "Text from the project plate (Portfolio 2027)"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from plate",
       "place": "Unterschleißheim, Germany"
     },
     {
@@ -708,8 +717,8 @@
       "section": "pp",
       "title": "Baku 2040",
       "subtitle": {
-        "en": "Metropolitan masterplan · Azerbaijan · 2019–20 · ISOCARP Award",
-        "de": "Metropolitaner Masterplan · Aserbaidschan · 2019–20 · ISOCARP Award"
+        "en": "Metropolitan masterplan · Azerbaijan · 2019–20 · ISOCARP Award (team)",
+        "de": "Masterplan für die Metropolregion · Aserbaidschan · 2019–20 · ISOCARP Award (Team)"
       },
       "coords": [
         40.4093,
@@ -724,12 +733,21 @@
         "board": null
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "role": {
+          "en": "GIS Analyst & Regional/Urban Planner at Albert Speer + Partner (09/2019–12/2020). GIS analysis and map production for the masterplan: 50+ analytical maps and datasets for mobility, land-use and environmental planning.",
+          "de": "GIS-Analyst & Stadt-/Regionalplaner bei Albert Speer + Partner (09/2019–12/2020). GIS-Analysen und Kartenproduktion für den Masterplan: 50+ Analysekarten und Datensätze für Mobilität, Flächennutzung und Umweltplanung."
+        },
+        "overview": {
+          "en": "The Baku 2040 Masterplan sets out the land-use and growth structure of the capital region: a dense historic core around Icherisheher, metro- and rail-served centres such as 28 May, Koroghlu and Bakikhanov, and growth areas in Binagadi, Sabunchu, Khirdalan and Zigh/Hovsan, framed by lakes, hills and the Caspian coast.",
+          "de": "Der Masterplan Baku 2040 legt die Flächennutzungs- und Wachstumsstruktur der Hauptstadtregion fest: einen dichten historischen Kern um Icherisheher, durch Metro und Bahn erschlossene Zentren wie 28 May, Koroghlu und Bakikhanov sowie Wachstumsgebiete in Binagadi, Sabunchu, Khirdalan und Zigh/Hovsan, gerahmt von Seen, Hügeln und der Kaspischen Küste."
+        },
+        "note": {
+          "en": "Project team at Albert Speer + Partner; the ISOCARP Award went to the masterplan.",
+          "de": "Projektteam bei Albert Speer + Partner; der ISOCARP Award ging an den Masterplan."
+        },
+        "source": "Text from the project plate (Portfolio 2027)"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from plate",
       "place": "Baku, Azerbaijan"
     },
     {
@@ -753,12 +771,17 @@
         "board": null
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "role": {
+          "en": "Regional & Urban Planner and GIS Expert, then Team Lead Regional & Urban Planning & GIS at Albert Speer + Partner. Led the GIS and urban-planning workstream: spatial modelling for mobility and infrastructure, population projections and growth scenarios for 2040.",
+          "de": "Stadt- und Regionalplaner und GIS-Experte, danach Teamleiter Stadt- & Regionalplanung & GIS bei Albert Speer + Partner. Leitung des GIS- und Stadtplanungs-Arbeitspakets: räumliche Modellierung für Mobilität und Infrastruktur, Bevölkerungsprognosen und Wachstumsszenarien für 2040."
+        },
+        "overview": {
+          "en": "Regional master plan for the Nizwa–Manah region in Al Dakhiliyah Governorate, Oman. Wadi systems and agricultural land form the landscape frame; Nizwa and Farq act as primary centres, with Tanuf, Taymsa, Manah and Birkat Al Mawz as secondary and emerging centres linked by regional roads and a proposed rail/freight corridor.",
+          "de": "Regionaler Masterplan für die Region Nizwa–Manah im Gouvernement Al Dakhiliyah, Oman. Wadi-Systeme und landwirtschaftliche Flächen bilden den landschaftlichen Rahmen; Nizwa und Farq sind Hauptzentren, Tanuf, Taymsa, Manah und Birkat Al Mawz Neben- und Entwicklungszentren, verbunden durch Regionalstraßen und einen geplanten Bahn-/Güterkorridor."
+        },
+        "source": "Text from the project plate (Portfolio 2027)"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from plate",
       "place": "Nizwa, Oman"
     },
     {
@@ -782,12 +805,17 @@
         "board": null
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "role": {
+          "en": "Regional & Urban Planner and GIS Expert, then Team Lead at Albert Speer + Partner. Led the GIS and urban-planning workstream for the zoning: spatial analysis, zone delineation and map production.",
+          "de": "Stadt- und Regionalplaner und GIS-Experte, danach Teamleiter bei Albert Speer + Partner. Leitung des GIS- und Planungs-Arbeitspakets für die Zonierung: räumliche Analyse, Abgrenzung der Zonen und Kartenproduktion."
+        },
+        "overview": {
+          "en": "Landscape and agricultural zoning for Wilayat Nizwa and Wilayat Manah. Zone I – Wadi Andam Halfayn (around Taymsa, Nizwa and Tanuf) and Zone II – Wadi Halfayn (around Manah, Farq and Birkat Al Mawz): protect the wadi system, activate productive landscapes, connect communities, buffer and adapt, and enable infrastructure along resilient edges.",
+          "de": "Landschafts- und Agrarzonierung für die Wilayat Nizwa und Manah. Zone I – Wadi Andam Halfayn (um Taymsa, Nizwa und Tanuf) und Zone II – Wadi Halfayn (um Manah, Farq und Birkat Al Mawz): Wadi-System schützen, produktive Landschaften aktivieren, Gemeinden verbinden, Puffer und Anpassung schaffen und Infrastruktur an resilienten Rändern ermöglichen."
+        },
+        "source": "Text from the project plate (Portfolio 2027)"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from plate",
       "place": "Wadi Andam Halfayn, Oman"
     },
     {
@@ -803,7 +831,7 @@
         28.72
       ],
       "scale": "watershed",
-      "context": null,
+      "context": "Competition-based regional strategy",
       "featured": false,
       "images": {
         "thumb": "images/pp05-thumb.jpg",
@@ -811,12 +839,17 @@
         "board": null
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "role": {
+          "en": "Urban and regional planner and GIS lead: watershed analysis, strategy framework, corridor sections and map production.",
+          "de": "Stadt- und Regionalplaner und GIS-Verantwortlicher: Einzugsgebietsanalyse, Strategierahmen, Korridorschnitte und Kartenproduktion."
+        },
+        "overview": {
+          "en": "Competition-based regional strategy for the Küçükçekmece–Sazlıdere watershed in Istanbul (about 654 km²): protect and restore water sources, a continuous green-infrastructure network from ridge to coast, nature-based answers to drought, heavy rain and sea-level rise, land use within watershed capacity, and community stewardship.",
+          "de": "Wettbewerbsbasierte Regionalstrategie für das Einzugsgebiet Küçükçekmece–Sazlıdere in Istanbul (rund 654 km²): Wasserquellen schützen und wiederherstellen, ein durchgehendes grünes Netz vom Kamm bis zur Küste, naturbasierte Antworten auf Dürre, Starkregen und Meeresspiegelanstieg, Flächennutzung im Rahmen der Tragfähigkeit und Beteiligung der Bevölkerung."
+        },
+        "source": "Text from the project plate (Portfolio 2027)"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from plate",
       "place": "Istanbul, Türkiye"
     },
     {
@@ -840,12 +873,29 @@
         "board": "images/gi01-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "Who gets the sun? Time-dependent shadow modelling of every building part ≥ 30 m on Frankfurt’s real LoD2 roofscape.",
+          "de": "Wer bekommt die Sonne? Zeitabhängige Schattenmodellierung aller Gebäudeteile ab 30 m auf Frankfurts realer LoD2-Dachlandschaft."
+        },
+        "question": {
+          "en": "How do Frankfurt’s buildings of 30 m and more shade the streets and roofs around them, and how many hours of direct sun does each spot lose to them in a day?",
+          "de": "Wie verschatten Frankfurts Gebäude ab 30 m die Straßen und Dächer um sie herum, und wie viele Stunden direkter Sonne verliert jeder Ort dadurch an einem Tag?"
+        },
+        "overview": {
+          "en": "A city-scale 3D geospatial analysis investigating how Frankfurt’s high-rise buildings affect direct solar access across surrounding streets and rooftops. The project integrates official LoD2 building geometries with solar- position modelling to calculate time-dependent shadow patterns and daily cumulative sunlight loss.",
+          "de": "Eine stadtweite 3D-Geodatenanalyse dazu, wie Frankfurts Hochhäuser den direkten Sonnenzugang der umliegenden Straßen und Dächer beeinflussen. Amtliche LoD2-Gebäudegeometrien werden mit Sonnenstandsmodellen verknüpft, um zeitabhängige Schattenmuster und den täglichen Verlust an Sonnenstunden zu berechnen."
+        },
+        "data": {
+          "en": "3D-Gebaudemodelle LoD2, Frankfurt am Main — HVBG Hessen, dl-de/zero-2-0 (geometry, measured heights, 429,824 roof planes) OpenStreetMap, buildings with building:levels = 10, extract 5 Nov 2026 — names, use, architect only (ODbL 1.0) pvlib — NREL Solar Position Algorithm (Reda & Andreas, 2004)",
+          "de": "3D-Gebaudemodelle LoD2, Frankfurt am Main — HVBG Hessen, dl-de/zero-2-0 (geometry, measured heights, 429,824 roof planes) OpenStreetMap, buildings with building:levels = 10, extract 5 Nov 2026 — names, use, architect only (ODbL 1.0) pvlib — NREL Solar Position Algorithm (Reda & Andreas, 2004)"
+        },
+        "limits": {
+          "en": "Geometry only: clear sky assumed; spires and antennas thinner than LoD2, façade shadows, trees and terrain shading are left out; buildings outside the city receive no shadow. OSM is not a height source: 37 of 344 OSM buildings tagged ≥ 10 levels have no LoD2 part ≥ 30 m (their LoD2 median: 27.8 m). Results are not measured sunlight, temperature or property values.",
+          "de": "Geometry only: clear sky assumed; spires and antennas thinner than LoD2, façade shadows, trees and terrain shading are left out; buildings outside the city receive no shadow. OSM is not a height source: 37 of 344 OSM buildings tagged ≥ 10 levels have no LoD2 part ≥ 30 m (their LoD2 median: 27.8 m). Results are not measured sunlight, temperature or property values."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Frankfurt am Main"
     },
     {
@@ -869,12 +919,29 @@
         "board": "images/gi02-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "Can a squirrel cross Hamburg without touching the ground? A connectivity network of 228,091 street-tree crowns.",
+          "de": "Kann ein Eichhörnchen Hamburg durchqueren, ohne den Boden zu berühren? Ein Konnektivitätsnetz aus 228.091 Straßenbaumkronen."
+        },
+        "question": {
+          "en": "Can a squirrel cross Hamburg without touching the ground, jumping only between street-tree crowns and green areas, and where would a single new tree make the biggest difference?",
+          "de": "Kann ein Eichhörnchen Hamburg durchqueren, indem es nur zwischen Straßenbaumkronen und Grünflächen springt – und wo würde ein einziger neuer Baum am meisten bewirken?"
+        },
+        "overview": {
+          "en": "A network analysis of Hamburg’s street-tree canopy. Every registered street tree becomes a crown with its recorded diameter; crowns that touch, or sit close enough to jump between, are linked. Parks, cemeteries and allotments are safe islands, everything else is lava. The web map recomputes the network live as trees are planted or removed.",
+          "de": "Eine Netzwerkanalyse des Hamburger Straßenbaum-Kronendachs. Jeder erfasste Straßenbaum wird zur Krone mit seinem gemessenen Durchmesser; Kronen, die sich berühren oder nah genug für einen Sprung sind, werden verbunden. Parks, Friedhöfe und Kleingärten sind sichere Inseln, alles andere ist Lava. Die Webkarte berechnet das Netz live neu, wenn Bäume gepflanzt oder entfernt werden."
+        },
+        "data": {
+          "en": "Straßenbaumkataster Hamburg — BUKEA, dl-de/by-2-0: 229,013 trees, the 228,091 with a crown diameter of 0–35 m are used Digitaler Grünplan — BUKEA, dl-de/by-2-0: 3,673 public green areas, 2,054 allotment gardens, 70 cemeteries OpenStreetMap roads (ODbL 1.0) — motorway to secondary, tunnels excluded",
+          "de": "Straßenbaumkataster Hamburg — BUKEA, dl-de/by-2-0: 229,013 trees, the 228,091 with a crown diameter of 0–35 m are used Digitaler Grünplan — BUKEA, dl-de/by-2-0: 3,673 public green areas, 2,054 allotment gardens, 70 cemeteries OpenStreetMap roads (ODbL 1.0) — motorway to secondary, tunnels excluded"
+        },
+        "limits": {
+          "en": "Circles are not branches: real crown shape, and whether two crowns above a road meet, are unknown. The 2 m jump is a starting assumption, not a measured squirrel jump. Trees in parks and on private land are not in the register, so parks count as whole islands and private gardens are missing. A link is a possible path, not an observed squirrel.",
+          "de": "Circles are not branches: real crown shape, and whether two crowns above a road meet, are unknown. The 2 m jump is a starting assumption, not a measured squirrel jump. Trees in parks and on private land are not in the register, so parks count as whole islands and private gardens are missing. A link is a possible path, not an observed squirrel."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Hamburg"
     },
     {
@@ -898,12 +965,29 @@
         "board": "images/gi03-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "How much more city fits into one Hamburg block? Plan rules, LoD2 reality and three densification scenarios for Barmbek-Std 42.",
+          "de": "Wie viel mehr Stadt passt in einen Hamburger Block? Planrecht, LoD2-Bestand und drei Nachverdichtungsszenarien für Barmbek-Süd 42."
+        },
+        "question": {
+          "en": "How much floor area does a binding land-use plan still leave open in an existing block, and how much of that paper reserve survives realistic constraints?",
+          "de": "Wie viel Geschossfläche lässt ein rechtsverbindlicher Bebauungsplan in einem bestehenden Block noch offen – und wie viel dieser Reserve auf dem Papier bleibt unter realistischen Einschränkungen übrig?"
+        },
+        "overview": {
+          "en": "An interactive 3D tool for one Hamburg block, Bebauungsplan Barmbek-Süd 42 (2019). For each of its 26 parcels it compares what the plan allows, what stands today in the LoD2 city model, how much is still free on paper, and how much could realistically be added while today’s buildings stay.",
+          "de": "Ein interaktives 3D-Werkzeug für einen Hamburger Block, Bebauungsplan Barmbek-Süd 42 (2019). Für jedes der 26 Flurstücke vergleicht es, was der Plan zulässt, was heute laut LoD2-Stadtmodell steht, wie viel auf dem Papier noch frei ist und wie viel realistisch ergänzt werden könnte, während der heutige Bestand bleibt."
+        },
+        "data": {
+          "en": "Bebauungsplan Barmbek-Süd 42 — Bezirksamt Hamburg-Nord, HmbGVBI. 2019 S. 191 (sheet digitised: the XPlanGML WES returned no features) 3D-Stadtmodell LoD2-DE 2023-04-01 and ALKIS INSPIRE parcels 2020-04-20 — FHH, LGV, dl-de/by-2-0 Street trees & green areas — FHH, BUKEA, dl-de/by-2-0",
+          "de": "Bebauungsplan Barmbek-Süd 42 — Bezirksamt Hamburg-Nord, HmbGVBI. 2019 S. 191 (sheet digitised: the XPlanGML WES returned no features) 3D-Stadtmodell LoD2-DE 2023-04-01 and ALKIS INSPIRE parcels 2020-04-20 — FHH, LGV, dl-de/by-2-0 Street trees & green areas — FHH, BUKEA, dl-de/by-2-0"
+        },
+        "limits": {
+          "en": "A scenario on the published plan, not a planning or legal assessment. Not checked: Abstandsflächen (HBauO), roof structure, yard use for deliveries and parking, private trees, ownership and economics. Zones were digitised from the plan sheet; parcels date from 2020.",
+          "de": "A scenario on the published plan, not a planning or legal assessment. Not checked: Abstandsflächen (HBauO), roof structure, yard use for deliveries and parking, private trees, ownership and economics. Zones were digitised from the plan sheet; parcels date from 2020."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Hamburg-Barmbek"
     },
     {
@@ -927,12 +1011,29 @@
         "board": "images/gi04-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "How far below Stralau’s streets and buildings does the groundwater lie, and how high can it rise? A 2 × 2 km 3D block of Berlin.",
+          "de": "Wie tief unter Stralaus Straßen und Gebäuden liegt das Grundwasser, und wie hoch kann es steigen? Ein 3D-Block von 2 × 2 km in Berlin."
+        },
+        "question": {
+          "en": "How far below Stralau’s streets and buildings does the groundwater lie, and how high can it rise?",
+          "de": "Wie tief unter Stralaus Straßen und Gebäuden liegt das Grundwasser, und wie hoch kann es steigen?"
+        },
+        "overview": {
+          "en": "An interactive 3D block of Rummelsburger Bucht and the Stralau peninsula with the groundwater shown as a second surface under the city. Four chapters: the visible city, the invisible water, a cut through the peninsula, and the highest groundwater level to expect.",
+          "de": "Ein interaktiver 3D-Block der Rummelsburger Bucht und der Halbinsel Stralau, in dem das Grundwasser als zweite Oberfläche unter der Stadt erscheint. Vier Kapitel: die sichtbare Stadt, das unsichtbare Wasser, ein Schnitt durch die Halbinsel und der höchste zu erwartende Grundwasserstand."
+        },
+        "data": {
+          "en": "DGM1 digital terrain model, 1m — Geoportal Berlin LoD2 3D building models, CityGML — Geoportal Berlin Umweltatlas 02.07 Flurabstand 2020, depth to groundwater, 1m; zeHGW highest expected level, isolines and water areas (WFS) — all dl-de/zero-2-O",
+          "de": "DGM1 digital terrain model, 1m — Geoportal Berlin LoD2 3D building models, CityGML — Geoportal Berlin Umweltatlas 02.07 Flurabstand 2020, depth to groundwater, 1m; zeHGW highest expected level, isolines and water areas (WFS) — all dl-de/zero-2-O"
+        },
+        "limits": {
+          "en": "Groundwater isolines 2020 and monitoring wells could not be downloaded, so the result is not cross-checked against them. Depths are a modelled raster, not measurements at each building. This is not a building-damage or flood-risk assessment.",
+          "de": "Groundwater isolines 2020 and monitoring wells could not be downloaded, so the result is not cross-checked against them. Depths are a modelled raster, not measurements at each building. This is not a building-damage or flood-risk assessment."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Berlin-Stralau"
     },
     {
@@ -956,12 +1057,29 @@
         "board": "images/gi05-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "How far does a delay travel through Germany's long-distance rail network? Timetable, the real Monday and what-if closures.",
+          "de": "Wie weit reist eine Verspätung durch Deutschlands Fernverkehrsnetz? Fahrplan, der reale Montag und Was-wäre-wenn-Sperrungen."
+        },
+        "question": {
+          "en": "Plan, the real day and what if: how far does a delay travel through Germany's long-distance rail network?",
+          "de": "Fahrplan, realer Tag und Was-wäre-wenn: Wie weit reist eine Verspätung durch Deutschlands Fernverkehrsnetz?"
+        },
+        "overview": {
+          "en": "An animated map of all 841 long-distance trains in Germany on Monday 23 November 2026, 06:00-18:00, at 432 stations. Three modes: PLAN (the timetable), IST (that day’s real delays) and WHAT IF: close Köln Hbf, Frankfurt (Main) Hbf, Hannover Hbf and/or the Köln—Rhein/Main high-speed line for one hour, alone or in any of 16 combinations.",
+          "de": "Eine animierte Karte aller 841 Fernzüge in Deutschland am Montag, 23. November 2026, 06:00–18:00, an 432 Bahnhöfen. Drei Modi: PLAN (der Fahrplan), IST (die realen Verspätungen des Tages) und WAS WÄRE WENN: Köln Hbf, Frankfurt (Main) Hbf, Hannover Hbf und/oder die Schnellfahrstrecke Köln–Rhein/Main für eine Stunde sperren, einzeln oder in 16 Kombinationen."
+        },
+        "data": {
+          "en": "gtfs.de / DELFI e.V. long-distance GTFS feed, CC BY 4.0 — timetable, stops and shapes gtfs.de real-time delays of 23 Nov 2026 — arrival and departure delay per stop (724 of 841 trains covered) Board basemap: country outlines, Natural Earth via world-atlas (public domain)",
+          "de": "gtfs.de / DELFI e.V. long-distance GTFS feed, CC BY 4.0 — timetable, stops and shapes gtfs.de real-time delays of 23 Nov 2026 — arrival and departure delay per stop (724 of 841 trains covered) Board basemap: country outlines, Natural Earth via world-atlas (public domain)"
+        },
+        "limits": {
+          "en": "WHAT IF is a gentle model, not a forecast: turnarounds are estimated and dispatching is not modelled. Real-time data covers 724 of 841 trains; gaps carry the last known delay. One day, one window: no statement about typical punctuality.",
+          "de": "WHAT IF is a gentle model, not a forecast: turnarounds are estimated and dispatching is not modelled. Real-time data covers 724 of 841 trains; gaps carry the last known delay. One day, one window: no statement about typical punctuality."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Germany"
     },
     {
@@ -985,12 +1103,29 @@
         "board": "images/gi06-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "Where does cold night air flow and collect in Koblenz’s valleys, and which homes sit inside the lake you cannot see?",
+          "de": "Wo fließt kalte Nachtluft in Koblenz' Tälern und wo sammelt sie sich – und welche Wohnungen liegen in dem See, den man nicht sieht?"
+        },
+        "question": {
+          "en": "Where does cold night air flow and collect in Koblenz’s valleys, and which homes sit inside the invisible lake?",
+          "de": "Wo fließt kalte Nachtluft in Koblenz' Tälern und wo sammelt sie sich, und welche Wohnungen liegen im unsichtbaren See?"
+        },
+        "overview": {
+          "en": "Two hours after sunset, cold air drains off the Hunsrück and the Westerwald and pools in the Rhine and Moselle valleys. Koblenz sits at the bottom of a lake you cannot see. A 3D map makes it visible: the modelled cold-air layer over the terrain, its flow as moving particles, LoD2 buildings and the satellite night temperature.",
+          "de": "Zwei Stunden nach Sonnenuntergang fließt kalte Luft von Hunsrück und Westerwald ab und sammelt sich in Rhein- und Moseltal. Koblenz liegt am Grund eines Sees, den man nicht sieht. Eine 3D-Karte macht ihn sichtbar: die modellierte Kaltluftschicht über dem Gelände, ihr Abfluss als bewegte Partikel, LoD2-Gebäude und die nächtliche Satelliten-Oberflächentemperatur."
+        },
+        "data": {
+          "en": "DWD ORKA-DE cold-air height, volume-flux density and flow, hour 2 after sunset, 50 m — via LfU Rheinland-Pfalz, CC BY 40 LfU RLP Cold-/Hot-Spots, satellite night of 6 Aug 2024 — CC BY 4.0 DGM1, LoD2, Basis-DLM, DOP20 — © GeoBasis-DE / LVermGeo RP, dl-de/by-2.0",
+          "de": "DWD ORKA-DE cold-air height, volume-flux density and flow, hour 2 after sunset, 50 m — via LfU Rheinland-Pfalz, CC BY 40 LfU RLP Cold-/Hot-Spots, satellite night of 6 Aug 2024 — CC BY 4.0 DGM1, LoD2, Basis-DLM, DOP20 — © GeoBasis-DE / LVermGeo RP, dl-de/by-2.0"
+        },
+        "limits": {
+          "en": "A model for a clear, calm summer night; on windy or cloudy nights the lake does not form. The 50 m grid does not resolve single streets; buildings are land use in the model, not obstacles. The satellite night temperature is one night's surface temperature relative to the district mean; rivers stay warm.",
+          "de": "A model for a clear, calm summer night; on windy or cloudy nights the lake does not form. The 50 m grid does not resolve single streets; buildings are land use in the model, not obstacles. The satellite night temperature is one night's surface temperature relative to the district mean; rivers stay warm."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Koblenz"
     },
     {
@@ -1014,12 +1149,29 @@
         "board": "images/gi07-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "How far must Istanbul walk to its nearest earthquake assembly area, and what does the official data leave out?",
+          "de": "Wie weit muss Istanbul bis zum nächsten Erdbeben-Sammelplatz laufen, und was lassen die amtlichen Daten aus?"
+        },
+        "question": {
+          "en": "How many Istanbul residents live more than a short walk from an official assembly area, and where are the gaps in the data itself?",
+          "de": "Wie viele Menschen in Istanbul wohnen mehr als einen kurzen Fußweg von einem amtlichen Sammelplatz entfernt, und wo liegen die Lücken in den Daten selbst?"
+        },
+        "overview": {
+          "en": "Istanbul lists 5,599 earthquake assembly areas. This map measures the walk from every building to the nearest one along OpenStreetMap streets and paths, and shows what the data leaves out. On the live map, tapping a building draws its route.",
+          "de": "Istanbul weist 5.599 Erdbeben-Sammelplätze aus. Die Karte misst den Fußweg von jedem Gebäude zum nächsten Sammelplatz über OpenStreetMap-Straßen und -Wege und zeigt, was in den Daten fehlt. In der Live-Karte zeichnet ein Klick auf ein Gebäude seine Route."
+        },
+        "data": {
+          "en": "Acil Durum Toplanma Alanlari — iBB Acik Veri Portali (5,599 points) OpenStreetMap walk network, buildings, open spaces — Geofabrik extract, ODbL WorldPop 2020, 100 m constrained population — CC BY 40",
+          "de": "Acil Durum Toplanma Alanlari — iBB Acik Veri Portali (5,599 points) OpenStreetMap walk network, buildings, open spaces — Geofabrik extract, ODbL WorldPop 2020, 100 m constrained population — CC BY 40"
+        },
+        "limits": {
+          "en": "Walking distance ignores slope, rubble, crowding and the capacity of each area, which the official list does not give. In 309 neighbourhoods most residents live where OSM has no buildings: hatched as a data gap, not a result. Population is modelled (WorldPop 2020).",
+          "de": "Walking distance ignores slope, rubble, crowding and the capacity of each area, which the official list does not give. In 309 neighbourhoods most residents live where OSM has no buildings: hatched as a data gap, not a result. Population is modelled (WorldPop 2020)."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Istanbul"
     },
     {
@@ -1043,12 +1195,29 @@
         "board": "images/gi08-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "How hot does it feel on Frankfurt’s public squares in a heatwave, and where would design help most? SOLWEIG at 1 m, hour by hour.",
+          "de": "Wie heiß fühlt es sich auf Frankfurts Plätzen bei einer Hitzewelle an, und wo würde Gestaltung am meisten helfen? SOLWEIG mit 1 m Auflösung, Stunde für Stunde."
+        },
+        "question": {
+          "en": "How hot does it feel on Frankfurt’s public squares during a heatwave, and where would design (trees, surfaces) help most?",
+          "de": "Wie heiß fühlt es sich auf Frankfurts öffentlichen Plätzen während einer Hitzewelle an, und wo würde Gestaltung (Bäume, Oberflächen) am meisten helfen?"
+        },
+        "overview": {
+          "en": "An independent research project that simulates outdoor thermal comfort on 24 squares of Frankfurt’s Altstadt and Innenstadt at 1 m × 1 m, hour by hour, with the physically based radiation model SOLWEIG (UMEP), for the 24–28 June 2026 heatwave (DWD Frankfurt: up to 40.8 °C, five tropical nights in a row).",
+          "de": "Ein unabhängiges Forschungsprojekt, das den thermischen Komfort im Freien auf 24 Plätzen der Frankfurter Alt- und Innenstadt mit 1 m × 1 m Auflösung stündlich simuliert – mit dem physikalisch basierten Strahlungsmodell SOLWEIG (UMEP) für die Hitzewelle vom 24.–28. Juni 2026 (DWD Frankfurt: bis 40,8 °C, fünf Tropennächte in Folge)."
+        },
+        "data": {
+          "en": "DGM1, DOM1, ALKIS buildings, DOP20 aerial photo — HVBG Hessen · Baumkataster Frankfurt — 1 m canopy height raster · DWD station 01420 Frankfurt/Main, hourly 2026 (provisional); own surface mapping (UMEP classes)",
+          "de": "DGM1, DOM1, ALKIS buildings, DOP20 aerial photo — HVBG Hessen · Baumkataster Frankfurt — 1 m canopy height raster · DWD station 01420 Frankfurt/Main, hourly 2026 (provisional); own surface mapping (UMEP classes)"
+        },
+        "limits": {
+          "en": "Provisional airport weather applied uniformly: the urban air-temperature excess and calmer wind in enclosed squares are not modelled, so felt temperatures are likely conservative. Not validated against measurements. Awnings, fountains, private trees and green facades are missing.",
+          "de": "Provisional airport weather applied uniformly: the urban air-temperature excess and calmer wind in enclosed squares are not modelled, so felt temperatures are likely conservative. Not validated against measurements. Awnings, fountains, private trees and green facades are missing."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "link": "https://barisparlatangiller.github.io/Urban-Heat-Stress---Frankfurt-Platz/",
       "place": "Frankfurt am Main"
     },
@@ -1073,12 +1242,29 @@
         "board": "images/gi09-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "Where does the smell of İzmir’s inner gulf go, hour by hour? A representative odour-drift scenario over the 3D city.",
+          "de": "Wohin zieht der Geruch der inneren Bucht von İzmir, Stunde für Stunde? Ein repräsentatives Geruchsausbreitungsszenario über der 3D-Stadt."
+        },
+        "question": {
+          "en": "Which parts of İzmir sit inside the odour cloud, how often, and how much do buildings make it linger?",
+          "de": "Welche Teile İzmirs liegen in der Geruchswolke, wie oft, und wie stark halten Gebäude sie fest?"
+        },
+        "overview": {
+          "en": "Sewage-fed streams and canals empty into İzmir’s shallow inner gulf. On a hot July afternoon the imbat, the sea breeze from the north-west, picks up the smell of the water, the stream mouths, a wastewater plant and a landfill and pushes it into the city. The map follows that cloud for 24 hours on the 21st of every month.",
+          "de": "Abwasserführende Bäche und Kanäle münden in die flache innere Bucht von İzmir. An einem heißen Julinachmittag nimmt der Imbat, die Seebrise aus Nordwest, den Geruch des Wassers, der Bachmündungen, einer Kläranlage und einer Deponie auf und trägt ihn in die Stadt. Die Karte verfolgt diese Wolke 24 Stunden lang am 21. jedes Monats."
+        },
+        "data": {
+          "en": "Open-Meteo hourly 10 m wind at 38.49 N 27.11 E, 21st of each month, Nov 2025 – Oct 2026 · İzBB gulf water-quality stations and air-quality data; gulf sea-surface temperature · OpenStreetMap sources, buildings and trees; GHSL building heights; terrain DEM",
+          "de": "Open-Meteo hourly 10 m wind at 38.49 N 27.11 E, 21st of each month, Nov 2025 – Oct 2026 · İzBB gulf water-quality stations and air-quality data; gulf sea-surface temperature · OpenStreetMap sources, buildings and trees; GHSL building heights; terrain DEM"
+        },
+        "limits": {
+          "en": "Two scenarios. With buildings and on bare terrain, to isolate how built form traps the cloud. A representative scenario, not a measurement: there are no emission data and no CFD. Source weights are documented assumptions. One wind point drives the field; 12 sample days stand for the year. Read hours as relative exposure, not as smell complaints.",
+          "de": "Two scenarios. With buildings and on bare terrain, to isolate how built form traps the cloud. A representative scenario, not a measurement: there are no emission data and no CFD. Source weights are documented assumptions. One wind point drives the field; 12 sample days stand for the year. Read hours as relative exposure, not as smell complaints."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "İzmir"
     },
     {
@@ -1102,12 +1288,29 @@
         "board": "images/gi10-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "Where do Berlin’s wild bees find flowers, where are the gaps between them, and which flowering stops would close them?",
+          "de": "Wo finden Berlins Wildbienen Blüten, wo liegen die Lücken dazwischen, und welche blühenden Trittsteine würden sie schließen?"
+        },
+        "question": {
+          "en": "Can a wild bee cross Neukölln? Where are the flower islands, the bee highways between them and the missing links, and which small plantings would join them?",
+          "de": "Kann eine Wildbiene Neukölln durchqueren? Wo sind die Blüteninseln, die Bienen-Highways dazwischen und die fehlenden Verbindungen – und welche kleinen Pflanzungen würden sie verbinden?"
+        },
+        "overview": {
+          "en": "A pilot area of 7 x 6 km around Tempelhofer Feld, Hasenheide and northern Neukölln, mapped in detail: every biotope patch scored for flowers and nesting ground, every street and park tree with its flowering months, every building. Above the city floats a honeycomb of 30 m cells: size shows how strongly a cell links flower patches, colour how many wild bees people have recorded nearby.",
+          "de": "Ein Pilotgebiet von 7 × 6 km um Tempelhofer Feld, Hasenheide und Nord-Neukölln, detailliert kartiert: jede Biotopfläche nach Blüten- und Nistangebot bewertet, jeder Straßen- und Parkbaum mit seinen Blühmonaten, jedes Gebäude. Über der Stadt schwebt eine Wabe aus 30-m-Zellen: Die Größe zeigt, wie stark eine Zelle Blühflächen verbindet, die Farbe, wie viele Wildbienen in der Nähe beobachtet wurden."
+        },
+        "data": {
+          "en": "Biotoptypen 2024, Versiegelung 2021, Baumbestand, Grunanlagen — SenMVKU Berlin, dl-de/zero-2-O iNaturalist and GBIF wild-bee records (no honey bee), 1,058 in the pilot, 103 taxa OpenStreetMap bus and tram stops, ODbL",
+          "de": "Biotoptypen 2024, Versiegelung 2021, Baumbestand, Grunanlagen — SenMVKU Berlin, dl-de/zero-2-O iNaturalist and GBIF wild-bee records (no honey bee), 1,058 in the pilot, 103 taxa OpenStreetMap bus and tram stops, ODbL"
+        },
+        "limits": {
+          "en": "A model of potential, not measured nectar or verified flight routes. Scores are expert-style rules. Records cluster where people walk: no record does not mean no bees. Wild bees differ widely by species.",
+          "de": "A model of potential, not measured nectar or verified flight routes. Scores are expert-style rules. Records cluster where people walk: no record does not mean no bees. Wild bees differ widely by species."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "Berlin-Neukölln"
     },
     {
@@ -1131,12 +1334,29 @@
         "board": "images/gi11-board.jpg"
       },
       "case_study": {
-        "problem": null,
-        "approach": null,
-        "outcome": null,
-        "evidence": null
+        "lead": {
+          "en": "Is a stage a map? Six performers, one song at OVO Arena Wembley, mapped every two seconds on a 24 x 24m stage plan.",
+          "de": "Ist eine Bühne eine Karte? Sechs Performerinnen, ein Song in der OVO Arena Wembley, alle zwei Sekunden auf einem 24 × 24 m Bühnenplan kartiert."
+        },
+        "question": {
+          "en": "Can a live performance be read as a map: where does each performer spend the song, how far does she walk, and how does the formation change?",
+          "de": "Lässt sich eine Live-Performance als Karte lesen: Wo verbringt jede Performerin den Song, wie weit geht sie, und wie verändert sich die Formation?"
+        },
+        "overview": {
+          "en": "The six members of Manifest during Intro & Hileli, live at OVO Arena Wembley, are mapped on a stage plan in sync with the published video. Each performer leaves footprints in her colour: a circle wherever she stopped, growing with the time she stood there, so the song draws its own map.",
+          "de": "Die sechs Mitglieder von Manifest werden während „Intro & Hileli“, live in der OVO Arena Wembley, synchron zum veröffentlichten Video auf einem Bühnenplan kartiert. Jede Performerin hinterlässt Fußabdrücke in ihrer Farbe: einen Kreis, wo sie stehen blieb, der mit der Verweildauer wächst – so zeichnet der Song seine eigene Karte."
+        },
+        "data": {
+          "en": "Published concert video (YouTube), song from 0:26 to 4:50 Own observation: 798 positions, one per performer every 2 s; 162 direct observations, the rest interpolated; certainty per sample Own stage plan, hand-drawn from the video (GeoPackage)",
+          "de": "Published concert video (YouTube), song from 0:26 to 4:50 Own observation: 798 positions, one per performer every 2 s; 162 direct observations, the rest interpolated; certainty per sample Own stage plan, hand-drawn from the video (GeoPackage)"
+        },
+        "limits": {
+          "en": "All positions are read by eye from one camera; 110 samples are not visible and many are interpolated. The stage plan is approximate. Position, not choreography intent: the map shows where, not why.",
+          "de": "All positions are read by eye from one camera; 110 samples are not visible and many are interpolated. The stage plan is approximate. Position, not choreography intent: the map shows where, not why."
+        },
+        "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
-      "status": "needs_content (case-study text from the A3 board)",
+      "status": "case study from board",
       "place": "London"
     },
     {
@@ -1157,7 +1377,7 @@
       "images": {
         "thumb": "images/dc01-thumb.jpg",
         "full": "images/dc01-full.jpg",
-        "board": null
+        "board": "images/dc01-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1186,7 +1406,7 @@
       "images": {
         "thumb": "images/dc02-thumb.jpg",
         "full": "images/dc02-full.jpg",
-        "board": null
+        "board": "images/dc02-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1212,7 +1432,7 @@
       "images": {
         "thumb": "images/dc03-thumb.jpg",
         "full": "images/dc03-full.jpg",
-        "board": null
+        "board": "images/dc03-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1241,7 +1461,7 @@
       "images": {
         "thumb": "images/dc04-thumb.jpg",
         "full": "images/dc04-full.jpg",
-        "board": null
+        "board": "images/dc04-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1267,7 +1487,7 @@
       "images": {
         "thumb": "images/dc05-thumb.jpg",
         "full": "images/dc05-full.jpg",
-        "board": null
+        "board": "images/dc05-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1296,7 +1516,7 @@
       "images": {
         "thumb": "images/dc06-thumb.jpg",
         "full": "images/dc06-full.jpg",
-        "board": null
+        "board": "images/dc06-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1322,7 +1542,7 @@
       "images": {
         "thumb": "images/dc07-thumb.jpg",
         "full": "images/dc07-full.jpg",
-        "board": null
+        "board": "images/dc07-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1351,7 +1571,7 @@
       "images": {
         "thumb": "images/dc08-thumb.jpg",
         "full": "images/dc08-full.jpg",
-        "board": null
+        "board": "images/dc08-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1380,7 +1600,7 @@
       "images": {
         "thumb": "images/dc09-thumb.jpg",
         "full": "images/dc09-full.jpg",
-        "board": null
+        "board": "images/dc09-board.jpg"
       },
       "case_study": {
         "problem": null,
@@ -1771,7 +1991,7 @@
       "no": "II",
       "title": {
         "en": "Geospatial Intelligence",
-        "de": "Geodaten-Intelligenz"
+        "de": "Geodatenanalyse"
       },
       "motto": {
         "en": "Reveal & optimise.",

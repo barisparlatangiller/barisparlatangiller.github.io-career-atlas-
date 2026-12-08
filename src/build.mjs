@@ -47,13 +47,13 @@ function header(rel, home) {
   const a = (id, k) => `<a href="${home ? '' : rel}#${id}">${U(k)}</a>`;
   return `<a class="skip" href="#main">${U('skip')}</a>
 <header class="top"><div class="wrap">
-<a class="mark" href="${home ? '#top' : rel}"><span class="mono">Bariş Parlatangiller</span><span class="mono dim"> · Urban Systems &amp; Spatial Intelligence</span></a>
+<a class="mark" href="${home ? '#top' : rel}"><span class="mono">Barış Parlatangiller</span><span class="mono dim"> · Urban Systems &amp; Spatial Intelligence</span></a>
 <nav aria-label="Sections">${a('atlas', 'nav_atlas')}${a('career', 'nav_career')}${a('work', 'nav_work')}${a('method', 'nav_method')}${a('cv', 'nav_cv')}${a('contact', 'nav_contact')}</nav>
 <div class="lang" role="group" aria-label="Language / Sprache"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="de" aria-pressed="false">DE</button></div>
 </div></header>`;
 }
 function footer(rel) {
-  return `<footer class="foot"><div class="wrap"><span class="mono">© 2026 Bariş Parlatangiller</span>${U('footer', 'span', ' class="mono dim"')}<a class="mono" href="${esc(D.person.links.github)}">GitHub</a></div></footer>
+  return `<footer class="foot"><div class="wrap"><span class="mono">© 2026 Barış Parlatangiller</span>${U('footer', 'span', ' class="mono dim"')}<a class="mono" href="${esc(D.person.links.github)}">GitHub</a></div></footer>
 <script src="${rel}app.js" defer></script></body></html>`;
 }
 
@@ -61,8 +61,7 @@ function footer(rel) {
 function markers() {
   const m = [];
   const careerPlaces = [
-    { id: 'izmir', coords: [38.4237, 27.1428], t: { en: 'İzmir', de: 'İzmir' }, s: { en: '2014–2022 · Dokuz Eylül University · SINIR Planning · Municipality of Konak', de: '2014–2022 · Dokuz-Eylül-Universität · SINIR Planning · Stadtverwaltung Konak' } },
-    { id: 'bursa', coords: [40.1885, 29.0610], t: { en: 'BEB Development Agency', de: 'BEB Entwicklungsagentur' }, s: { en: '2018–2019 · Regional & urban planner / GIS analyst', de: '2018–2019 · Regional- & Stadtplaner / GIS-Analyst' } },
+    { id: 'izmir', coords: [38.4237, 27.1428], t: { en: 'İzmir', de: 'İzmir' }, s: { en: '2014–2022 · Dokuz Eylül University · BEB Development Agency · SINIR Planning · Municipality of Konak', de: '2014–2022 · Dokuz-Eylül-Universität · BEB Entwicklungsagentur · SINIR Planning · Stadtverwaltung Konak' } },
     { id: 'frankfurt', coords: [50.1109, 8.6821], t: { en: 'Frankfurt am Main', de: 'Frankfurt am Main' }, s: { en: 'Home base · Albert Speer + Partner 2019–2020 and 2022–2024', de: 'Standort · Albert Speer + Partner 2019–2020 und 2022–2024' } },
     { id: 'munich', coords: [48.1374, 11.5755], t: { en: 'Munich', de: 'München' }, s: { en: '2024–2025 · Mahl Gebhard Konzepte', de: '2024–2025 · Mahl Gebhard Konzepte' } },
   ];
@@ -76,18 +75,21 @@ function markers() {
 }
 
 // ---------- sections ----------
+function mapList() {
+  const ms = markers(), order = ['career', 'consult', 'pp', 'gi', 'dc', 'dmc'];
+  return order.map(l => `<h3 class="mono">${U('layer_' + l)}</h3><ul>${ms.filter(m => m.layer === l).map(m => `<li>${m.href ? `<a href="${esc(m.href)}">${T(m.title)}</a>` : T(m.title)} — ${T(m.sub)}</li>`).join('')}</ul>`).join('');
+}
 function hero(svg) {
   const zones = regionBoxes();
   const layers = ['career', 'consult', 'pp', 'gi', 'dc', 'dmc'];
   return `<section class="hero wrap" id="top" aria-labelledby="h1">
 <div class="hero-txt">
-<p class="mono">${U('kicker_statement')}</p>
-<h1 id="h1">${T({ en: 'Cities are systems,', de: 'Städte sind Systeme,' })}<br><em>${T({ en: 'not objects.', de: 'keine Objekte.' })}</em></h1>
-<div class="rule" aria-hidden="true"></div>
-<p class="name">Bariş Parlatangiller</p>
+<h1 id="h1" class="name">Barış Parlatangiller</h1>
 <p class="role">${U('role_line')}</p>
+<p class="statement" aria-label="${esc(UI.kicker_statement.en)}">${T({ en: 'Cities are systems,', de: 'Städte sind Systeme,' })}<br><em>${T({ en: 'not objects.', de: 'keine Objekte.' })}</em></p>
+<div class="rule" aria-hidden="true"></div>
 <p class="tag">${T(D.person.tagline)}</p>
-<div class="acts"><a class="btn p" href="#work">${U('cta_work')} <span aria-hidden="true">→</span></a><a class="btn" href="#cv">${U('cta_cv')}</a></div>
+<div class="acts"><a class="btn p" href="#work">${U('cta_work')} <span aria-hidden="true">→</span></a><a class="btn" href="#cv">${U('cta_cv')}</a><a class="btn" href="#contact">${U('cta_contact')}</a></div>
 <p class="mono dim based">${U('based')}</p>
 </div>
 <div class="hero-map" id="atlas">
@@ -96,7 +98,7 @@ function hero(svg) {
 <div class="map-ctl">
 <div class="ctl-row" role="group" aria-label="Layers"><span class="mono">${U('map_show')}</span>${layers.map(l => `<button type="button" class="chip k-${l}" data-layer="${l}" aria-pressed="true"><i aria-hidden="true"></i>${U('layer_' + l)}</button>`).join('')}<span class="chip static"><i class="home-i" aria-hidden="true"></i>${U('home_base')}</span></div>
 <div class="ctl-row" role="group" aria-label="Zoom"><span class="mono">${U('map_zoom')}</span>${Object.keys(zones).map(z => `<button type="button" class="zbtn" data-zone="${z}" aria-pressed="${z === 'all'}">${U('z_' + z)}</button>`).join('')}</div>
-<details class="maplist"><summary class="mono">${U('map_list')}</summary><div class="ml"></div></details>
+<details class="maplist"><summary class="mono">${U('map_list')}</summary><div class="ml">${mapList()}</div></details>
 </div></div></section>`;
 }
 
@@ -136,7 +138,7 @@ function career() {
   const langs = D.person.languages.map(l => `<li><span>${T(l.lang)}</span><span class="mono dim">${T(l.level)}</span></li>`).join('');
   const awards = D.awards.map(a => `<li>${T(a.title)}</li>`).join('');
   return `<section class="blk wrap" id="career" aria-labelledby="h-career" data-lens="gis">
-<div class="blkhd"><span class="mono">01 — ${U('career_kicker')}</span><span class="mono dim">8+ · 6 · 7</span></div>
+<div class="blkhd"><span class="mono">01 — ${U('career_kicker')}</span></div>
 <h2 id="h-career">${U('career_title_a')} <em>${U('career_title_b')}</em></h2>
 ${gantt}
 <div class="legend">${[['lead', 'leg_lead'], ['plan', 'leg_plan'], ['gis', 'leg_gis'], ['edu', 'leg_edu']].map(([k, l]) => `<span class="k-${k}"><i></i>${U(l)}</span>`).join('')}</div>
@@ -147,8 +149,8 @@ ${gantt}
 }
 
 function works() {
-  const card = p => `<a class="w" href="work/${p.id}/"><figure><img src="images/${p.id}-thumb.jpg" alt="" loading="lazy" width="900" height="675"></figure><span class="code mono">${p.section.toUpperCase()} ${p.id.slice(2)}</span><b>${esc(p.title)}</b>${T(p.subtitle, 'span', ' class="sub"')}</a>`;
-  return `<section class="blk wrap" id="work" aria-labelledby="h-work"><div class="blkhd"><span class="mono">02 — ${U('work_kicker')}</span><span class="mono dim">${PROJECTS.length} ${UI.projects.en}</span></div>
+  const card = p => `<a class="w" href="work/${p.id}/"><figure><picture><source type="image/webp" srcset="images/${p.id}-thumb-600.webp 600w, images/${p.id}-thumb.webp 900w" sizes="(max-width:960px) 92vw, 24vw"><img src="images/${p.id}-thumb.jpg" alt="" loading="lazy" decoding="async" width="900" height="675"></picture></figure><span class="code mono">${p.section.toUpperCase()} ${p.id.slice(2)}</span><b>${esc(p.title)}</b>${T(p.subtitle, 'span', ' class="sub"')}</a>`;
+  return `<section class="blk wrap" id="work" aria-labelledby="h-work"><div class="blkhd"><span class="mono">02 — ${U('work_kicker')}</span><span class="mono dim">${PROJECTS.length} ${U('projects')}</span></div>
 <h2 id="h-work">${U('work_title_a')} <em>${U('work_title_b')}</em></h2>
 ${D.sections.map(s => { const ps = PROJECTS.filter(p => p.section === s.id); return `<div class="sec s-${s.id}"><div class="sechd"><span class="no" aria-hidden="true">${s.no}</span><h3>${T(s.title)}</h3><p class="motto">${T(s.motto)}</p><p class="mono dim">${ps.length} ${U('projects')}</p></div><div class="wg">${ps.map(card).join('')}</div></div>`; }).join('')}
 </section>`;
@@ -156,7 +158,7 @@ ${D.sections.map(s => { const ps = PROJECTS.filter(p => p.section === s.id); ret
 
 function feature() {
   const p = PROJECTS.find(x => x.id === 'gi01');
-  return `<section class="feat" aria-label="${esc(p.title)}"><img src="images/${p.id}-full.jpg" alt="${esc(p.title)}: ${esc(p.subtitle.en)}" loading="lazy" width="2000" height="1414">
+  return `<section class="feat" aria-label="${esc(p.title)}"><picture><source type="image/webp" srcset="images/${p.id}-full.webp"><img src="images/${p.id}-full.jpg" alt="${esc(p.title)}: ${esc(p.subtitle.en)}" loading="lazy" decoding="async" width="2000" height="1414"></picture>
 <a class="cap" href="work/${p.id}/"><span class="mono">GI 01 · ${T(SECTION.gi.title)}</span><span class="ct">${esc(p.title)}.</span>${T(p.subtitle, 'span', ' class="cs"')}<span class="mono more">${T(UI.map_open)} →</span></a></section>`;
 }
 
@@ -210,17 +212,22 @@ function projectPage(p, i) {
   const s = SECTION[p.section];
   const prev = PROJECTS[(i - 1 + PROJECTS.length) % PROJECTS.length], next = PROJECTS[(i + 1) % PROJECTS.length];
   const cs = p.case_study || {};
-  const csRows = [['problem', { en: 'Question', de: 'Fragestellung' }], ['approach', { en: 'Approach', de: 'Vorgehen' }], ['outcome', { en: 'Outcome', de: 'Ergebnis' }], ['evidence', { en: 'Evidence', de: 'Nachweis' }]].filter(([k]) => cs[k]);
-  const desc = `${p.title} — ${p.subtitle.en}. ${s.title.en}, portfolio of Bariş Parlatangiller.`;
-  return head({ title: `${p.title} · Bariş Parlatangiller`, desc, rel, canonical: `${SITE_URL}work/${p.id}/`, ogImage: `${SITE_URL}images/${p.id}-thumb.jpg` }) +
+  const has = k => cs[k] && (cs[k].en || cs[k].de);
+  const csBlock = (has('question') || has('overview') || has('role')) ? `<div class="wrap cs">
+${has('lead') ? T(cs.lead, 'p', ' class="cs-lead"') : ''}
+${has('role') ? `<div class="cs-role"><h2 class="mono">${T({ en: 'My role', de: 'Meine Rolle' })}</h2>${T(cs.role, 'p')}</div>` : ''}
+<div class="cs-g">${has('question') ? `<div><h2 class="mono">${T({ en: 'Research question', de: 'Fragestellung' })}</h2>${T(cs.question, 'p')}</div>` : ''}${has('overview') ? `<div><h2 class="mono">${T({ en: 'Overview', de: 'Überblick' })}</h2>${T(cs.overview, 'p')}</div>` : ''}</div>
+${has('note') ? T(cs.note, 'p', ' class="small dim"') : ''}<div class="cs-g small">${has('data') ? `<div><h2 class="mono">${T({ en: 'Data sources', de: 'Datenquellen' })}</h2><p lang="en">${esc(cs.data.en)}</p></div>` : ''}${has('limits') ? `<div><h2 class="mono">${T({ en: 'Limitations', de: 'Grenzen' })}</h2><p lang="en">${esc(cs.limits.en)}</p></div>` : ''}</div></div>` : '';
+  const desc = `${p.title} — ${p.subtitle.en}. ${s.title.en}, portfolio of Barış Parlatangiller.`;
+  return head({ title: `${p.title} · Barış Parlatangiller`, desc, rel, canonical: `${SITE_URL}work/${p.id}/`, ogImage: `${SITE_URL}images/${p.id}-thumb.jpg` }) +
     `<body class="proj s-${p.section}">${header(rel, false)}<main id="main">
 <div class="wrap phd"><a class="mono back" href="${rel}#work">← ${U('back')}</a>
 <p class="mono code">${p.section.toUpperCase()} ${p.id.slice(2)} · ${T(s.title)}</p>
 <h1>${esc(p.title)}.</h1>${T(p.subtitle, 'p', ' class="psub"')}
 <dl class="meta">${p.place ? `<div><dt class="mono">${U('location')}</dt><dd>${esc(p.place)}</dd></div>` : ''}<div><dt class="mono">${U('scale')}</dt><dd>${T(SCALE[p.scale] || p.scale)}</dd></div>${p.context ? `<div><dt class="mono">${U('context')}</dt><dd>${esc(p.context)}</dd></div>` : ''}${p.link ? `<div><dt class="mono">Web</dt><dd><a href="${esc(p.link)}">${U('live_site')} ↗</a></dd></div>` : ''}</dl></div>
-<figure class="pfull"><img src="${rel}images/${p.id}-full.jpg" alt="${esc(p.title)} — ${esc(p.subtitle.en)}" width="2000" height="1414"><figcaption class="wrap mono"><a href="${rel}images/${p.id}-full.jpg">${U('full_res')} ↗</a></figcaption></figure>
-${csRows.length ? `<div class="wrap cs">${csRows.map(([k, l]) => `<div><h2 class="mono">${T(l)}</h2>${T(cs[k], 'p')}</div>`).join('')}</div>` : ''}
-${p.images.board ? `<figure class="wrap pboard"><figcaption class="mono">${U('board')}</figcaption><a href="${rel}${p.images.board.replace('images/', 'images/')}"><img src="${rel}${p.images.board}" alt="${esc(p.title)} — technical board" loading="lazy" width="2000" height="1414"></a></figure>` : ''}
+<figure class="pfull"><picture><source type="image/webp" srcset="${rel}images/${p.id}-full.webp"><img src="${rel}images/${p.id}-full.jpg" alt="${esc(p.title)} — ${esc(p.subtitle.en)}" width="2000" height="1414" fetchpriority="high"></picture><figcaption class="wrap mono"><a href="${rel}images/${p.id}-full.jpg">${U('full_res')} ↗</a></figcaption></figure>
+${csBlock}
+${p.images.board ? `<figure class="wrap pboard"><figcaption class="mono">${p.section === 'dc' ? T({ en: 'Concept board', de: 'Konzepttafel' }) : U('board')}</figcaption><a href="${rel}${p.images.board.replace('images/', 'images/')}"><img src="${rel}${p.images.board}" alt="${esc(p.title)} — technical board" loading="lazy" width="2000" height="1414"></a></figure>` : ''}
 <nav class="wrap pnav" aria-label="Projects"><a href="${rel}work/${prev.id}/"><span class="mono">← ${U('prev')}</span><b>${esc(prev.title)}</b></a><a href="${rel}work/${next.id}/" class="nx"><span class="mono">${U('next')} →</span><b>${esc(next.title)}</b></a></nav>
 </main>` + footer(rel);
 }
@@ -233,13 +240,13 @@ fs.copyFileSync(path.join(ROOT, 'src/styles.css'), path.join(DIST, 'styles.css')
 fs.copyFileSync(path.join(ROOT, 'src/app.js'), path.join(DIST, 'app.js'));
 
 const svg = atlasSVG(markers());
-const jsonld = { '@context': 'https://schema.org', '@type': 'Person', name: 'Bariş Parlatangiller', jobTitle: 'Senior Urban & Regional Planner, Geospatial Intelligence Specialist', address: { '@type': 'PostalAddress', addressLocality: 'Frankfurt am Main', addressCountry: 'DE' }, email: `mailto:${D.person.email}`, url: SITE_URL, sameAs: [D.person.links.linkedin, D.person.links.github], alumniOf: 'Dokuz Eylül University', knowsLanguage: ['en', 'de', 'tr'] };
+const jsonld = { '@context': 'https://schema.org', '@type': 'Person', name: 'Barış Parlatangiller', jobTitle: 'Senior Urban & Regional Planner, Geospatial Intelligence Specialist', address: { '@type': 'PostalAddress', addressLocality: 'Frankfurt am Main', addressCountry: 'DE' }, email: `mailto:${D.person.email}`, url: SITE_URL, sameAs: [D.person.links.linkedin, D.person.links.github], alumniOf: 'Dokuz Eylül University', knowsLanguage: ['en', 'de', 'tr'] };
 const index = head({ title: UI.meta_title.en, desc: UI.meta_desc.en, rel: '', canonical: SITE_URL, ogImage: `${SITE_URL}og.jpg` }) +
   `<body class="home">${header('', true)}<main id="main">${hero(svg)}${facts()}${career()}${works()}${feature()}${method()}${dmc()}${cv()}${contact()}</main>
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>` + footer('');
 fs.writeFileSync(path.join(DIST, 'index.html'), index);
 PROJECTS.forEach((p, i) => { const dir = path.join(DIST, 'work', p.id); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, 'index.html'), projectPage(p, i)); });
-fs.writeFileSync(path.join(DIST, '404.html'), head({ title: 'Not found · Bariş Parlatangiller', desc: 'Page not found', rel: SITE_URL, canonical: SITE_URL, ogImage: `${SITE_URL}og.jpg` }) +
+fs.writeFileSync(path.join(DIST, '404.html'), head({ title: 'Not found · Barış Parlatangiller', desc: 'Page not found', rel: SITE_URL, canonical: SITE_URL, ogImage: `${SITE_URL}og.jpg` }) +
   `<body><main id="main" class="wrap nf"><p class="mono">404</p><h1>${T({ en: 'Off the map.', de: 'Außerhalb der Karte.' })}</h1><p><a class="btn" href="${SITE_URL}">${T({ en: 'Back to the atlas', de: 'Zurück zum Atlas' })}</a></p></main><script>/* no app on 404 */</script></body></html>`);
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE_URL}</loc></url>${PROJECTS.map(p => `<url><loc>${SITE_URL}work/${p.id}/</loc></url>`).join('')}</urlset>`);

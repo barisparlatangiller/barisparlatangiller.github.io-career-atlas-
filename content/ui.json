@@ -1,7 +1,7 @@
 {
   "meta_title": {
-    "en": "Bariş Parlatangiller · Urban Systems & Spatial Intelligence",
-    "de": "Bariş Parlatangiller · Urban Systems & Spatial Intelligence"
+    "en": "Barış Parlatangiller · Urban Systems & Spatial Intelligence",
+    "de": "Barış Parlatangiller · Urban Systems & Spatial Intelligence"
   },
   "meta_desc": {
     "en": "Urban & regional planner and GIS specialist in Frankfurt am Main. Eight years of masterplans, regional strategies, climate analysis and spatial consulting across seven countries.",
@@ -37,11 +37,11 @@
   },
   "kicker_statement": {
     "en": "Professional statement",
-    "de": "Haltung"
+    "de": "Leitbild"
   },
   "role_line": {
     "en": "Senior Urban & Regional Planner · Geospatial Intelligence · Project Leadership",
-    "de": "Senior Stadt- & Regionalplaner · Geodaten-Intelligenz · Projektleitung"
+    "de": "Senior Stadt- & Regionalplaner · Geodatenanalyse · Projektleitung"
   },
   "based": {
     "en": "Frankfurt am Main · valid German work authorisation",
@@ -104,8 +104,8 @@
     "de": "Türkei"
   },
   "z_izmir": {
-    "en": "İzmir",
-    "de": "İzmir"
+    "en": "Aegean",
+    "de": "Ägäis"
   },
   "z_east": {
     "en": "Caucasus & Gulf",
@@ -289,7 +289,7 @@
   },
   "board": {
     "en": "Technical board",
-    "de": "Technisches Board"
+    "de": "Technische Tafel"
   },
   "full_res": {
     "en": "Open full size",
@@ -310,5 +310,9 @@
   "map_ext": {
     "en": "Open the map",
     "de": "Karte öffnen"
+  },
+  "cta_contact": {
+    "en": "Contact",
+    "de": "Kontakt"
   }
 }
