@@ -1,0 +1,1821 @@
+{
+  "person": {
+    "name": "Baris Parlatangiller",
+    "headline": {
+      "en": "Urban planner & GIS specialist. I turn spatial data into decisions cities can act on.",
+      "de": "Stadtplaner & GIS-Spezialist. Ich übersetze Geodaten in Entscheidungen, mit denen Städte arbeiten können."
+    },
+    "headline_status": "EN taken from Portfolio 2027 (Bars's own words); DE is my translation – approve",
+    "base": "Frankfurt am Main, Germany",
+    "base_coords": [
+      50.1109,
+      8.6821
+    ],
+    "years_experience": "8+",
+    "years_status": "Resolved: 8+ (Portfolio 2027)",
+    "email": "barisparlatangiller@gmail.com",
+    "phone": null,
+    "phone_note": "Deliberately omitted from public site",
+    "work_authorisation": {
+      "en": "Valid German work authorisation",
+      "de": "Gültige Arbeitserlaubnis in Deutschland"
+    },
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/baris-parlatangiller-015867129/",
+      "github": "https://github.com/barisparlatangiller",
+      "series": "https://barisparlatangiller.github.io/",
+      "uhi": "https://barisparlatangiller.github.io/Urban-Heat-Stress---Frankfurt-Platz/"
+    },
+    "languages": [
+      {
+        "lang": {
+          "en": "English",
+          "de": "Englisch"
+        },
+        "level": {
+          "en": "Full professional",
+          "de": "Verhandlungssicher"
+        }
+      },
+      {
+        "lang": {
+          "en": "German",
+          "de": "Deutsch"
+        },
+        "level": "B2"
+      },
+      {
+        "lang": {
+          "en": "Turkish",
+          "de": "Türkisch"
+        },
+        "level": {
+          "en": "Native",
+          "de": "Muttersprache"
+        }
+      },
+      {
+        "lang": {
+          "en": "Japanese",
+          "de": "Japanisch"
+        },
+        "level": "A1",
+        "note": "Only on Urban Planner CV – confirm"
+      }
+    ],
+    "lenses": [
+      {
+        "id": "gis",
+        "label": {
+          "en": "GIS & Geodata",
+          "de": "GIS & Geodaten"
+        },
+        "cv_en": "Parlatangiller_CV_GIS_Expertise.pdf",
+        "cv_de": "Parlatangiller_Lebenslauf_GIS_Expertise.pdf"
+      },
+      {
+        "id": "planning",
+        "label": {
+          "en": "Urban & Regional Planning",
+          "de": "Stadt- & Regionalplanung"
+        },
+        "cv_en": "Parlatangiller_CV_Urban_Regional_Planner.pdf",
+        "cv_de": "Parlatangiller_Lebenslauf_Stadt_Regionalplaner.pdf"
+      },
+      {
+        "id": "site",
+        "label": {
+          "en": "Site Selection & Land",
+          "de": "Standortwahl & Flächen"
+        },
+        "cv_en": "Parlatangiller_CV_LandAcquisitionSiteSelection.pdf",
+        "cv_de": null
+      }
+    ],
+    "brand": "Urban Systems & Spatial Intelligence",
+    "statement": {
+      "en": "Cities are systems, not objects.",
+      "de": "Städte sind Systeme, keine Objekte."
+    },
+    "tagline": {
+      "en": "Bridging planning, intelligence, design and leadership for more resilient, adaptable cities.",
+      "de": "Planung, räumliche Intelligenz, Entwurf und Führung verbinden – für resilientere, anpassungsfähige Städte."
+    },
+    "facts": [
+      {
+        "n": "8+",
+        "label": {
+          "en": "years of international practice",
+          "de": "Jahre internationale Praxis"
+        }
+      },
+      {
+        "n": "7",
+        "label": {
+          "en": "countries: Germany, Türkiye, Oman, Saudi Arabia, Azerbaijan, Georgia, Qatar",
+          "de": "Länder: Deutschland, Türkei, Oman, Saudi-Arabien, Aserbaidschan, Georgien, Katar"
+        }
+      },
+      {
+        "n": "25",
+        "label": {
+          "en": "projects, from street to region",
+          "de": "Projekte, von der Straße bis zur Region"
+        }
+      },
+      {
+        "n": "ISOCARP",
+        "label": {
+          "en": "Award for the Baku 2040 Masterplan",
+          "de": "Award für den Masterplan Baku 2040"
+        }
+      }
+    ]
+  },
+  "experience": [
+    {
+      "id": "freelance",
+      "org": "Independent consulting",
+      "place": "Germany / remote · clients in İzmir & the Aegean region",
+      "coords": [
+        50.1109,
+        8.6821
+      ],
+      "country": "DE",
+      "from": "2025-06",
+      "to": null,
+      "role": {
+        "en": "Independent Consultant – Urban Planning, GIS & Spatial Analytics",
+        "de": "Selbstständiger Berater – Stadtplanung, GIS & räumliche Analytik"
+      },
+      "points": [],
+      "extra_places": [
+        {
+          "name": "Izmir region (Torbalı · Tire · Ödemiş)",
+          "coords": [
+            38.155,
+            27.362
+          ]
+        }
+      ],
+      "lenses": [
+        "gis",
+        "planning",
+        "site"
+      ],
+      "status": "Approved by Bars 8 Dec 2026",
+      "role_by_lens": {
+        "gis": {
+          "en": "Senior GIS & Spatial Analytics Consultant",
+          "de": "Senior GIS- und Geodatenanalyse-Berater"
+        },
+        "planning": {
+          "en": "Senior Urban Planning Consultant & Analysis Platform Developer",
+          "de": "Senior Stadtplanungsberater & Entwickler von Analyseplattformen"
+        },
+        "site": {
+          "en": "Consultant – Land Acquisition, Site Selection & Real Estate Development",
+          "de": "Berater – Flächenakquise, Standortwahl & Projektentwicklung"
+        }
+      },
+      "clients_note": {
+        "en": "Project-based advisory for private clients and investors; client names confidential.",
+        "de": "Projektbezogene Beratung für private Auftraggeber und Investoren; Namen vertraulich."
+      },
+      "engagements": [
+        {
+          "id": "e-datacentre",
+          "title": {
+            "en": "Data-centre site selection & feasibility",
+            "de": "Standortwahl & Machbarkeit Rechenzentrum"
+          },
+          "place": "İzmir",
+          "coords": [
+            38.4237,
+            27.1428
+          ],
+          "lenses": [
+            "site",
+            "planning"
+          ],
+          "text": {
+            "en": "Six-month consultancy comparing candidate sites and reviewing land suitability, zoning and permitting risk for the investment decision.",
+            "de": "Sechsmonatige Beratung: Vergleich von Standortalternativen, Prüfung von Flächeneignung, Planungsrecht und Genehmigungsrisiken für die Investitionsentscheidung."
+          }
+        },
+        {
+          "id": "e-agriland",
+          "title": {
+            "en": "Agricultural land acquisition research",
+            "de": "Recherche zum Erwerb landwirtschaftlicher Flächen"
+          },
+          "place": "Torbalı · Tire · Ödemiş",
+          "coords": [
+            38.155,
+            27.362
+          ],
+          "lenses": [
+            "site"
+          ],
+          "text": {
+            "en": "Assessed about 15 ha of olive-grove parcels and compiled a 3 ha acquisition recommendation portfolio.",
+            "de": "Bewertung von rund 15 ha Olivenhain-Parzellen und Zusammenstellung eines Ankaufsportfolios von 3 ha."
+          }
+        },
+        {
+          "id": "e-regeneration",
+          "title": {
+            "en": "Urban regeneration opportunity screening",
+            "de": "Screening von Stadterneuerungspotenzialen"
+          },
+          "place": "Bayraklı · Bornova · Karabağlar",
+          "coords": [
+            38.462,
+            27.216
+          ],
+          "lenses": [
+            "site",
+            "planning"
+          ],
+          "text": {
+            "en": "Identified regeneration opportunities through building-stock, zoning and seismic-risk assessment.",
+            "de": "Identifikation von Erneuerungspotenzialen über Gebäudebestand, Planungsrecht und seismisches Risiko."
+          }
+        },
+        {
+          "id": "e-retail",
+          "title": {
+            "en": "Commercial-centre location analysis",
+            "de": "Standortanalyse Einkaufszentren"
+          },
+          "place": "İzmir",
+          "coords": [
+            38.43,
+            27.15
+          ],
+          "lenses": [
+            "site",
+            "gis"
+          ],
+          "text": {
+            "en": "Screened 50+ commercial centres and evaluated 4 locations with demographic and accessibility analysis.",
+            "de": "Screening von 50+ Einkaufszentren und Bewertung von 4 Standorten mit Demografie- und Erreichbarkeitsanalysen."
+          }
+        },
+        {
+          "id": "e-models",
+          "title": {
+            "en": "Spatial decision-support models",
+            "de": "Räumliche Entscheidungsunterstützungsmodelle"
+          },
+          "place": "Mostly İzmir · 35+ districts · 13 municipalities",
+          "coords": [
+            38.36,
+            27.22
+          ],
+          "lenses": [
+            "gis",
+            "planning"
+          ],
+          "text": {
+            "en": "Models for earthquake resilience, 15-minute accessibility, solar potential and agricultural capacity in one decision-support environment; Python automation cut turnaround by about 60 %.",
+            "de": "Modelle zu Erdbebenresilienz, 15-Minuten-Erreichbarkeit, Solarpotenzial und Agrarkapazität in einer Entscheidungsumgebung; Python-Automatisierung verkürzte die Bearbeitungszeit um rund 60 %."
+          }
+        },
+        {
+          "id": "e-competitions",
+          "title": {
+            "en": "Competition & concept support",
+            "de": "Wettbewerbs- und Konzeptunterstützung"
+          },
+          "place": "remote",
+          "coords": null,
+          "lenses": [
+            "planning"
+          ],
+          "text": {
+            "en": "Planning analytics and scenario-comparison tools for design teams.",
+            "de": "Planungsanalytik und Szenariovergleichs-Tools für Entwurfsteams."
+          }
+        },
+        {
+          "id": "e-opendata",
+          "title": {
+            "en": "Independent open-data research",
+            "de": "Unabhängige Open-Data-Forschung"
+          },
+          "place": "Germany & international",
+          "coords": null,
+          "lenses": [
+            "gis"
+          ],
+          "text": {
+            "en": "Published geospatial studies on GitHub Pages – see section II and #30DayMapChallenge.",
+            "de": "Veröffentlichte Geodatenstudien auf GitHub Pages – siehe Abschnitt II und #30DayMapChallenge."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mahl",
+      "org": "Mahl Gebhard Konzepte",
+      "place": "Munich",
+      "coords": [
+        48.1374,
+        11.5755
+      ],
+      "country": "DE",
+      "from": "2024-10",
+      "to": "2025-05",
+      "role": {
+        "en": "Senior GIS Expert – Urban Planner",
+        "de": "Senior GIS-Experte – Stadtplaner"
+      },
+      "points": [
+        {
+          "en": "Led GIS workstreams for two climate-adaptation and land-use projects, including the Unterschleißheim open-space and climate-adaptation concept.",
+          "de": "Leitung der GIS-Arbeitspakete für zwei Klimaanpassungs- und Flächennutzungsprojekte, u. a. das Freiraum- und Klimaanpassungskonzept Unterschleißheim."
+        },
+        {
+          "en": "Remote sensing and GeoAI to locate heat, flood and ecological risk hotspots.",
+          "de": "Fernerkundung und GeoAI zur Identifikation von Hitze-, Hochwasser- und ökologischen Risiko-Hotspots."
+        },
+        {
+          "en": "Indicators, map packages and 3D outputs for decision-making; trained colleagues in ArcGIS and QGIS.",
+          "de": "Indikatoren, Kartenpakete und 3D-Outputs für Entscheidungen; Schulung von Kolleg*innen in ArcGIS und QGIS."
+        }
+      ],
+      "extra_places": [
+        {
+          "name": "Unterschleißheim",
+          "coords": [
+            48.2806,
+            11.577
+          ]
+        }
+      ],
+      "lenses": [
+        "gis",
+        "planning"
+      ],
+      "status": "NUMBER CONFLICT: 35+ indicators (GIS CV) vs 30+ (Planner CV) – numbers left out until confirmed"
+    },
+    {
+      "id": "asp-lead",
+      "org": "Albert Speer + Partner",
+      "place": "Frankfurt am Main",
+      "coords": [
+        50.1109,
+        8.6821
+      ],
+      "country": "DE",
+      "from": "2023-09",
+      "to": "2024-09",
+      "role": {
+        "en": "Team Lead – GIS & Regional/Urban Planning",
+        "de": "Teamleiter GIS & Stadt- und Regionalplanung"
+      },
+      "points": [
+        {
+          "en": "Managed a cross-functional GIS and urban planning team across several international projects.",
+          "de": "Leitung eines bereichsübergreifenden GIS- und Stadtplanungsteams über mehrere internationale Projekte."
+        },
+        {
+          "en": "Led or co-led strategy chapters, maps, dashboards, station-area studies and GIS technical reports.",
+          "de": "Leitung bzw. Co-Leitung von Strategiekapiteln, Karten, Dashboards, Bahnhofsumfeldstudien und GIS-Fachberichten."
+        },
+        {
+          "en": "Represented the team in client meetings and trained client stakeholders in GIS.",
+          "de": "Vertretung des Teams bei Kund*innen und GIS-Schulungen für Kundenstakeholder."
+        }
+      ],
+      "lenses": [
+        "gis",
+        "planning"
+      ]
+    },
+    {
+      "id": "asp-specialist",
+      "org": "Albert Speer + Partner",
+      "place": "Frankfurt am Main & international",
+      "coords": [
+        50.1109,
+        8.6821
+      ],
+      "country": "DE",
+      "from": "2022-06",
+      "to": "2023-08",
+      "role": {
+        "en": "Regional & Urban Planner, GIS Specialist",
+        "de": "Stadt- und Regionalplaner, GIS-Spezialist"
+      },
+      "points": [
+        {
+          "en": "Strategic planning across Oman, Saudi Arabia, Azerbaijan, Georgia and Qatar, including the Nizwa 2040 regional master plan and the Wadi Andam Halfayn landscape zoning strategy.",
+          "de": "Strategische Planung in Oman, Saudi-Arabien, Aserbaidschan, Georgien und Katar, u. a. Regionalplan Nizwa 2040 und Landschaftszonierung Wadi Andam Halfayn."
+        },
+        {
+          "en": "Spatial modelling for mobility and infrastructure packages covering roughly 450,000 to over 2 million people.",
+          "de": "Räumliche Modellierung für Mobilitäts- und Infrastrukturpakete für rund 450.000 bis über 2 Mio. Menschen."
+        },
+        {
+          "en": "Population projections and growth scenarios for 2040 and 2050.",
+          "de": "Bevölkerungsprognosen und Wachstumsszenarien für 2040 und 2050."
+        }
+      ],
+      "extra_places": [
+        {
+          "name": "Nizwa, Oman",
+          "coords": [
+            22.9333,
+            57.5333
+          ]
+        }
+      ],
+      "countries_worked": [
+        "OM",
+        "SA",
+        "AZ",
+        "GE",
+        "QA"
+      ],
+      "lenses": [
+        "gis",
+        "planning",
+        "site"
+      ]
+    },
+    {
+      "id": "konak",
+      "org": "Municipality of Konak",
+      "place": "Izmir",
+      "coords": [
+        38.4189,
+        27.1287
+      ],
+      "country": "TR",
+      "from": "2021-10",
+      "to": "2022-05",
+      "role": {
+        "en": "Regional & Urban Planner, GIS Analyst",
+        "de": "Stadt- und Regionalplaner, GIS-Analyst"
+      },
+      "points": [
+        {
+          "en": "Led development, standardisation and QA/QC of municipal GIS datasets used across departments.",
+          "de": "Aufbau, Standardisierung und QS kommunaler GIS-Datensätze für mehrere Fachabteilungen."
+        },
+        {
+          "en": "Introduced GIS layers, data standards and analysis routines for recurring municipal use.",
+          "de": "Einführung von GIS-Layern, Datenstandards und Analyseroutinen für den wiederkehrenden kommunalen Einsatz."
+        }
+      ],
+      "lenses": [
+        "gis",
+        "planning"
+      ],
+      "status": "'150+ layers' appears for both Konak and Baku in GIS CV – confirm which"
+    },
+    {
+      "id": "sinir",
+      "org": "SINIR Planning Ltd.",
+      "place": "Izmir",
+      "coords": [
+        38.4237,
+        27.1428
+      ],
+      "country": "TR",
+      "from": "2021-01",
+      "to": "2021-09",
+      "role": {
+        "en": "Project Manager – Urban Planning & GIS",
+        "de": "Projektleiter – Stadtplanung & GIS"
+      },
+      "points": [
+        {
+          "en": "Managed a public industrial/residential development planning project from analysis to reporting; land suitability and infrastructure analyses for about 25 ha.",
+          "de": "Leitung eines öffentlichen Industrie-/Wohnbauplanungsprojekts von der Analyse bis zum Bericht; Eignungs- und Infrastrukturanalysen für rund 25 ha."
+        },
+        {
+          "en": "Trained and led 15+ colleagues in ArcGIS and QGIS.",
+          "de": "Schulung und Leitung von 15+ Kolleg*innen in ArcGIS und QGIS."
+        }
+      ],
+      "lenses": [
+        "planning",
+        "site"
+      ]
+    },
+    {
+      "id": "asp-junior",
+      "org": "Albert Speer + Partner",
+      "place": "Frankfurt am Main & international",
+      "coords": [
+        50.1109,
+        8.6821
+      ],
+      "country": "DE",
+      "from": "2019-09",
+      "to": "2020-12",
+      "role": {
+        "en": "GIS Analyst – Regional & Urban Planning",
+        "de": "GIS-Analyst – Stadt- und Regionalplanung"
+      },
+      "points": [
+        {
+          "en": "GIS analysis and map production for the Baku 2040 Masterplan (ISOCARP Award) and related strategy packages.",
+          "de": "GIS-Analysen und Kartenproduktion für den Masterplan Baku 2040 (ISOCARP Award) und weitere Strategiepakete."
+        }
+      ],
+      "extra_places": [
+        {
+          "name": "Baku, Azerbaijan",
+          "coords": [
+            40.4093,
+            49.8671
+          ]
+        }
+      ],
+      "lenses": [
+        "gis",
+        "planning"
+      ]
+    },
+    {
+      "id": "beb",
+      "org": "BEB Development Agency",
+      "place": "Turkey",
+      "coords": [
+        40.1885,
+        29.061
+      ],
+      "country": "TR",
+      "from": "2018-02",
+      "to": "2019-08",
+      "role": {
+        "en": "Regional & Urban Planner / GIS Analyst",
+        "de": "Regional- und Stadtplaner / GIS-Analyst"
+      },
+      "points": [
+        {
+          "en": "GIS analysis of water, energy and land-use systems for regional strategies such as Sakarya 2040 and Bilecik 2050.",
+          "de": "GIS-Analysen zu Wasser-, Energie- und Flächennutzungssystemen für Regionalstrategien wie Sakarya 2040 und Bilecik 2050."
+        }
+      ],
+      "lenses": [
+        "gis",
+        "planning"
+      ],
+      "status": "LOCATION: CVs say 'Izmir'; BEB agency is Bursa–Eskişehir–Bilecik – confirm where you were based"
+    }
+  ],
+  "education": [
+    {
+      "org": "Dokuz Eylül University",
+      "place": "Izmir",
+      "coords": [
+        38.3707,
+        27.205
+      ],
+      "from": "2014-09",
+      "to": "2018-06",
+      "degree": {
+        "en": "BSc City and Regional Planning",
+        "de": "B.Sc. Stadt- und Regionalplanung"
+      }
+    },
+    {
+      "org": "Izmir Institute of Technology & Ege University",
+      "place": "Izmir",
+      "coords": [
+        38.4237,
+        27.1428
+      ],
+      "from": "2018",
+      "to": "2021",
+      "degree": {
+        "en": "Postgraduate coursework (non-degree): urban planning, smart/regional systems, landscape & agricultural planning",
+        "de": "Postgraduale Studienleistungen (ohne Abschluss): Stadtplanung, Smart-/Regionalsysteme, Landschafts- und Agrarplanung"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "title": "ISOCARP Award – Baku 2040 Masterplan",
+      "coords": [
+        40.4093,
+        49.8671
+      ],
+      "year": null
+    },
+    {
+      "title": {
+        "en": "1st Prize – Bodrum Urban Design Project",
+        "de": "1. Preis – Bodrum Urban Design Project"
+      },
+      "coords": [
+        37.0344,
+        27.4305
+      ],
+      "year": null
+    },
+    {
+      "title": {
+        "en": "2nd Prize – Design Your Neighborhood 2025",
+        "de": "2. Preis – Design Your Neighborhood 2025"
+      },
+      "coords": null,
+      "year": 2025
+    },
+    {
+      "title": {
+        "en": "Finalist – Reimagine Elbphilharmonie",
+        "de": "Finalist – Reimagine Elbphilharmonie"
+      },
+      "coords": [
+        53.5413,
+        9.9841
+      ],
+      "year": null
+    },
+    {
+      "title": {
+        "en": "Finalist – Eliava Bazaar Project",
+        "de": "Finalist – Eliava Bazaar Project"
+      },
+      "coords": [
+        41.7151,
+        44.8271
+      ],
+      "year": null
+    }
+  ],
+  "awards_status": "Years and links missing for most awards",
+  "methodology": [
+    {
+      "en": "Input – collect & understand",
+      "de": "Input – sammeln & verstehen"
+    },
+    {
+      "en": "Process – clean & structure",
+      "de": "Prozess – bereinigen & strukturieren"
+    },
+    {
+      "en": "Model – analyse & evaluate",
+      "de": "Modell – analysieren & bewerten"
+    },
+    {
+      "en": "Decision – communicate & decide",
+      "de": "Entscheidung – kommunizieren & entscheiden"
+    },
+    {
+      "en": "Experience – design & activate",
+      "de": "Erlebnis – gestalten & aktivieren"
+    }
+  ],
+  "projects": [
+    {
+      "id": "pp01",
+      "section": "pp",
+      "title": "Unterschleißheim",
+      "subtitle": {
+        "en": "Care & development concept · Germany · 2025",
+        "de": "Pflege- und Entwicklungskonzept · Deutschland · 2025"
+      },
+      "coords": [
+        48.2806,
+        11.577
+      ],
+      "scale": "district",
+      "context": "Mahl Gebhard Konzepte",
+      "featured": true,
+      "images": {
+        "thumb": "images/pp01-thumb.jpg",
+        "full": "images/pp01-full.jpg",
+        "board": "images/pp01-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Unterschleißheim, Germany"
+    },
+    {
+      "id": "pp02",
+      "section": "pp",
+      "title": "Baku 2040",
+      "subtitle": {
+        "en": "Metropolitan masterplan · Azerbaijan · 2019–20 · ISOCARP Award",
+        "de": "Metropolitaner Masterplan · Aserbaidschan · 2019–20 · ISOCARP Award"
+      },
+      "coords": [
+        40.4093,
+        49.8671
+      ],
+      "scale": "city",
+      "context": "Albert Speer + Partner",
+      "featured": true,
+      "images": {
+        "thumb": "images/pp02-thumb.jpg",
+        "full": "images/pp02-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Baku, Azerbaijan"
+    },
+    {
+      "id": "pp03",
+      "section": "pp",
+      "title": "Nizwa 2040",
+      "subtitle": {
+        "en": "Regional master plan · Oman",
+        "de": "Regionaler Masterplan · Oman"
+      },
+      "coords": [
+        22.9333,
+        57.5333
+      ],
+      "scale": "region",
+      "context": "Albert Speer + Partner",
+      "featured": true,
+      "images": {
+        "thumb": "images/pp03-thumb.jpg",
+        "full": "images/pp03-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Nizwa, Oman"
+    },
+    {
+      "id": "pp04",
+      "section": "pp",
+      "title": "Wadi Andam Halfayn",
+      "subtitle": {
+        "en": "Landscape zoning · Oman",
+        "de": "Landschaftszonierung · Oman"
+      },
+      "coords": [
+        22.75,
+        58.15
+      ],
+      "scale": "region",
+      "context": "Albert Speer + Partner",
+      "featured": false,
+      "images": {
+        "thumb": "images/pp04-thumb.jpg",
+        "full": "images/pp04-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Wadi Andam Halfayn, Oman"
+    },
+    {
+      "id": "pp05",
+      "section": "pp",
+      "title": "Küçükçekmece–Sazlıdere",
+      "subtitle": {
+        "en": "Watershed framework · Türkiye",
+        "de": "Rahmenplan Wassereinzugsgebiet · Türkei"
+      },
+      "coords": [
+        41.03,
+        28.72
+      ],
+      "scale": "watershed",
+      "context": null,
+      "featured": false,
+      "images": {
+        "thumb": "images/pp05-thumb.jpg",
+        "full": "images/pp05-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Istanbul, Türkiye"
+    },
+    {
+      "id": "gi01",
+      "section": "gi",
+      "title": "Frankfurt's Giants",
+      "subtitle": {
+        "en": "Tower shadows on the shortest day · Frankfurt",
+        "de": "Hochhausschatten am kürzesten Tag · Frankfurt"
+      },
+      "coords": [
+        50.1109,
+        8.6821
+      ],
+      "scale": "city",
+      "context": "30DMC Day 5",
+      "featured": true,
+      "images": {
+        "thumb": "images/gi01-thumb.jpg",
+        "full": "images/gi01-full.jpg",
+        "board": "images/gi01-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Frankfurt am Main"
+    },
+    {
+      "id": "gi02",
+      "section": "gi",
+      "title": "The City Is Lava",
+      "subtitle": {
+        "en": "Canopy connectivity · Hamburg",
+        "de": "Kronendach-Konnektivität · Hamburg"
+      },
+      "coords": [
+        53.5511,
+        9.9937
+      ],
+      "scale": "city",
+      "context": "30DMC Day 13",
+      "featured": true,
+      "images": {
+        "thumb": "images/gi02-thumb.jpg",
+        "full": "images/gi02-full.jpg",
+        "board": "images/gi02-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Hamburg"
+    },
+    {
+      "id": "gi03",
+      "section": "gi",
+      "title": "Urban Potential",
+      "subtitle": {
+        "en": "Densification scenarios · Hamburg",
+        "de": "Nachverdichtungsszenarien · Hamburg"
+      },
+      "coords": [
+        53.583,
+        10.04
+      ],
+      "scale": "district",
+      "context": "30DMC Day 27",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi03-thumb.jpg",
+        "full": "images/gi03-full.jpg",
+        "board": "images/gi03-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Hamburg-Barmbek"
+    },
+    {
+      "id": "gi04",
+      "section": "gi",
+      "title": "City Above Water",
+      "subtitle": {
+        "en": "Groundwater block · Berlin",
+        "de": "Grundwasser-Block · Berlin"
+      },
+      "coords": [
+        52.494,
+        13.48
+      ],
+      "scale": "district",
+      "context": "30DMC Day 26",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi04-thumb.jpg",
+        "full": "images/gi04-full.jpg",
+        "board": "images/gi04-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Berlin-Stralau"
+    },
+    {
+      "id": "gi05",
+      "section": "gi",
+      "title": "12 Hours, One Network",
+      "subtitle": {
+        "en": "Rail delay cascade · Germany",
+        "de": "Kaskade von Bahnverspätungen · Deutschland"
+      },
+      "coords": [
+        51.0,
+        10.3
+      ],
+      "scale": "nation",
+      "context": "30DMC Day 24",
+      "featured": true,
+      "images": {
+        "thumb": "images/gi05-thumb.jpg",
+        "full": "images/gi05-full.jpg",
+        "board": "images/gi05-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Germany"
+    },
+    {
+      "id": "gi06",
+      "section": "gi",
+      "title": "The Invisible Lake",
+      "subtitle": {
+        "en": "Cold-air flow · Koblenz",
+        "de": "Kaltluftabfluss · Koblenz"
+      },
+      "coords": [
+        50.3569,
+        7.589
+      ],
+      "scale": "region",
+      "context": "30DMC Day 15",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi06-thumb.jpg",
+        "full": "images/gi06-full.jpg",
+        "board": "images/gi06-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Koblenz"
+    },
+    {
+      "id": "gi07",
+      "section": "gi",
+      "title": "Out of Reach",
+      "subtitle": {
+        "en": "Assembly-point access · Istanbul",
+        "de": "Erreichbarkeit von Sammelplätzen · Istanbul"
+      },
+      "coords": [
+        41.0082,
+        28.9784
+      ],
+      "scale": "city",
+      "context": "30DMC Day 18",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi07-thumb.jpg",
+        "full": "images/gi07-full.jpg",
+        "board": "images/gi07-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Istanbul"
+    },
+    {
+      "id": "gi08",
+      "section": "gi",
+      "title": "Urban Heat Stress",
+      "subtitle": {
+        "en": "Square microclimate, 1 m UTCI · Frankfurt",
+        "de": "Mikroklima auf Plätzen, 1 m UTCI · Frankfurt"
+      },
+      "coords": [
+        50.1109,
+        8.6821
+      ],
+      "scale": "square",
+      "context": "Independent research",
+      "featured": true,
+      "images": {
+        "thumb": "images/gi08-thumb.jpg",
+        "full": "images/gi08-full.jpg",
+        "board": "images/gi08-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "link": "https://barisparlatangiller.github.io/Urban-Heat-Stress---Frankfurt-Platz/",
+      "place": "Frankfurt am Main"
+    },
+    {
+      "id": "gi09",
+      "section": "gi",
+      "title": "The Invisible Cloud",
+      "subtitle": {
+        "en": "Odour dispersion · İzmir",
+        "de": "Geruchsausbreitung · İzmir"
+      },
+      "coords": [
+        38.4237,
+        27.1428
+      ],
+      "scale": "city",
+      "context": "30DMC Day 19",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi09-thumb.jpg",
+        "full": "images/gi09-full.jpg",
+        "board": "images/gi09-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "İzmir"
+    },
+    {
+      "id": "gi10",
+      "section": "gi",
+      "title": "Bee Highways",
+      "subtitle": {
+        "en": "Pollinator networks · Berlin",
+        "de": "Bestäubernetze · Berlin"
+      },
+      "coords": [
+        52.475,
+        13.4
+      ],
+      "scale": "district",
+      "context": "30DMC Day 20",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi10-thumb.jpg",
+        "full": "images/gi10-full.jpg",
+        "board": "images/gi10-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Berlin-Neukölln"
+    },
+    {
+      "id": "gi11",
+      "section": "gi",
+      "title": "Manifest on Stage",
+      "subtitle": {
+        "en": "Movement mapping · London",
+        "de": "Bewegungskartierung · London"
+      },
+      "coords": [
+        51.556,
+        -0.2796
+      ],
+      "scale": "speculative",
+      "context": "30DMC Day 25",
+      "featured": false,
+      "images": {
+        "thumb": "images/gi11-thumb.jpg",
+        "full": "images/gi11-full.jpg",
+        "board": "images/gi11-board.jpg"
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "London"
+    },
+    {
+      "id": "dc01",
+      "section": "dc",
+      "title": "Living Ruins · Avlu",
+      "subtitle": {
+        "en": "Heritage landscape · Kayaköy",
+        "de": "Kulturlandschaft · Kayaköy"
+      },
+      "coords": [
+        36.5755,
+        29.087
+      ],
+      "scale": "district",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc01-thumb.jpg",
+        "full": "images/dc01-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Kayaköy, Türkiye"
+    },
+    {
+      "id": "dc02",
+      "section": "dc",
+      "title": "Mosaic Pubvate",
+      "subtitle": {
+        "en": "Urban regeneration · Finalist · Tbilisi",
+        "de": "Stadterneuerung · Finalist · Tiflis"
+      },
+      "coords": [
+        41.73,
+        44.795
+      ],
+      "scale": "district",
+      "context": "Competition · Eliava Bazaar",
+      "featured": true,
+      "images": {
+        "thumb": "images/dc02-thumb.jpg",
+        "full": "images/dc02-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Tbilisi, Georgia"
+    },
+    {
+      "id": "dc03",
+      "section": "dc",
+      "title": "Cubic Flux",
+      "subtitle": {
+        "en": "Adaptive research campus · wetland site",
+        "de": "Adaptiver Forschungscampus · Feuchtgebiet"
+      },
+      "coords": null,
+      "scale": "building",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc03-thumb.jpg",
+        "full": "images/dc03-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board); location unknown",
+      "place": null
+    },
+    {
+      "id": "dc04",
+      "section": "dc",
+      "title": "Bostanlı Climate Corridor",
+      "subtitle": {
+        "en": "Climate-responsive street · İzmir",
+        "de": "Klimaangepasste Straße · İzmir"
+      },
+      "coords": [
+        38.457,
+        27.096
+      ],
+      "scale": "street",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc04-thumb.jpg",
+        "full": "images/dc04-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "İzmir"
+    },
+    {
+      "id": "dc05",
+      "section": "dc",
+      "title": "Kızıl Yamaç AgroPilot",
+      "subtitle": {
+        "en": "Speculative agriculture · Mars",
+        "de": "Spekulative Landwirtschaft · Mars"
+      },
+      "coords": null,
+      "scale": "speculative",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc05-thumb.jpg",
+        "full": "images/dc05-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board); location unknown",
+      "place": "Mars"
+    },
+    {
+      "id": "dc06",
+      "section": "dc",
+      "title": "Bodegas Vinival",
+      "subtitle": {
+        "en": "Adaptive reuse · Valencia",
+        "de": "Umnutzung · Valencia"
+      },
+      "coords": [
+        39.4699,
+        -0.3763
+      ],
+      "scale": "building",
+      "context": "Competition",
+      "featured": true,
+      "images": {
+        "thumb": "images/dc06-thumb.jpg",
+        "full": "images/dc06-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Valencia"
+    },
+    {
+      "id": "dc07",
+      "section": "dc",
+      "title": "The New Stage",
+      "subtitle": {
+        "en": "Lakefront amphitheatre · competition",
+        "de": "Amphitheater am Seeufer · Wettbewerb"
+      },
+      "coords": null,
+      "scale": "square",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc07-thumb.jpg",
+        "full": "images/dc07-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board); location unknown",
+      "place": null
+    },
+    {
+      "id": "dc08",
+      "section": "dc",
+      "title": "Rudolfstraße",
+      "subtitle": {
+        "en": "Green street design · Frankfurt",
+        "de": "Grüne Straße · Frankfurt"
+      },
+      "coords": [
+        50.104,
+        8.647
+      ],
+      "scale": "street",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc08-thumb.jpg",
+        "full": "images/dc08-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "Frankfurt am Main"
+    },
+    {
+      "id": "dc09",
+      "section": "dc",
+      "title": "Tactical Urbanism",
+      "subtitle": {
+        "en": "Cooler cities · İzmir",
+        "de": "Kühlere Städte · İzmir"
+      },
+      "coords": [
+        38.4237,
+        27.1428
+      ],
+      "scale": "district",
+      "context": "Competition",
+      "featured": false,
+      "images": {
+        "thumb": "images/dc09-thumb.jpg",
+        "full": "images/dc09-full.jpg",
+        "board": null
+      },
+      "case_study": {
+        "problem": null,
+        "approach": null,
+        "outcome": null,
+        "evidence": null
+      },
+      "status": "needs_content (case-study text from the A3 board)",
+      "place": "İzmir"
+    }
+  ],
+  "series": {
+    "name": "#30DayMapChallenge 2026",
+    "hub": "https://barisparlatangiller.github.io/",
+    "days": [
+      {
+        "day": 1,
+        "city": "Berlin",
+        "title": "Label vs. reality: rent and location",
+        "coords": [
+          52.52,
+          13.405
+        ],
+        "featured": false,
+        "url": "https://barisparlatangiller.github.io/30DMC26-D01-Points-Berlin-Rent-vs-Location/",
+        "status": "url verified"
+      },
+      {
+        "day": 2,
+        "city": "Leipzig",
+        "title": "Trees are not enough",
+        "coords": [
+          51.3397,
+          12.3731
+        ],
+        "featured": false,
+        "url": "https://barisparlatangiller.github.io/30DMC26-D02-Lines-Leipzig-Street-Canopy-Heat/",
+        "status": "url verified"
+      },
+      {
+        "day": 3,
+        "city": "Frankfurt",
+        "title": "Housing land squeeze / land value 2035",
+        "coords": [
+          50.1109,
+          8.6821
+        ],
+        "featured": false,
+        "url": "https://barisparlatangiller.github.io/30DMC26-D03-Polygons-Frankfurt-Land-Value-2035/",
+        "status": "url verified"
+      },
+      {
+        "day": 4,
+        "city": "Berlin",
+        "title": "Where Berlin brews",
+        "coords": [
+          52.52,
+          13.405
+        ],
+        "featured": false,
+        "url": "https://barisparlatangiller.github.io/30DMC26-D04-Clusters-Berlin-Coffee-Clusters/",
+        "status": "url verified"
+      },
+      {
+        "day": 5,
+        "city": "Frankfurt",
+        "title": "Frankfurt's Giants – shadows",
+        "coords": [
+          50.1109,
+          8.6821
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 6,
+        "city": "Istanbul",
+        "title": "Old names still",
+        "coords": [
+          41.0082,
+          28.9784
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 7,
+        "city": "Europe",
+        "title": "Christmas markets",
+        "coords": [
+          50.0,
+          10.0
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 8,
+        "city": "Munich",
+        "title": "Terraces / Die Dachrepublik",
+        "coords": [
+          48.1374,
+          11.5755
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 9,
+        "city": "Berlin",
+        "title": "Rural–urban: Homeoffice rettet das Dorf?",
+        "coords": [
+          52.52,
+          13.405
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 10,
+        "city": "New York",
+        "title": "NYC Pulse",
+        "coords": [
+          40.7128,
+          -74.006
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 11,
+        "city": "World",
+        "title": "Map of world music charts",
+        "coords": null,
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 12,
+        "city": "Leipzig",
+        "title": "The power of secondhand",
+        "coords": [
+          51.329,
+          12.333
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 13,
+        "city": "Hamburg",
+        "title": "The City Is Lava",
+        "coords": [
+          53.5511,
+          9.9937
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 14,
+        "city": "Frankfurt",
+        "title": "Borgesian map – every square metre",
+        "coords": [
+          50.1109,
+          8.6821
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 15,
+        "city": "Koblenz",
+        "title": "The Invisible Lake",
+        "coords": [
+          50.3569,
+          7.589
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 16,
+        "city": "Berlin",
+        "title": "Wheelchair access",
+        "coords": [
+          52.52,
+          13.405
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 17,
+        "city": "Frankfurt",
+        "title": "Light and dark",
+        "coords": [
+          50.1109,
+          8.6821
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 18,
+        "city": "Istanbul",
+        "title": "Assembly-area access (earthquake)",
+        "coords": [
+          41.0082,
+          28.9784
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 19,
+        "city": "Izmir",
+        "title": "Smells of the Gulf – Invisible Cloud",
+        "coords": [
+          38.4237,
+          27.1428
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 20,
+        "city": "Berlin",
+        "title": "Bee Highways",
+        "coords": [
+          52.475,
+          13.4
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 21,
+        "city": "Hamburg",
+        "title": "Playgrounds",
+        "coords": [
+          53.5511,
+          9.9937
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 22,
+        "city": "Frankfurt",
+        "title": "Flight projections",
+        "coords": [
+          50.1109,
+          8.6821
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 23,
+        "city": "Munich",
+        "title": "Pick your own",
+        "coords": [
+          48.1374,
+          11.5755
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 24,
+        "city": "Germany",
+        "title": "DB network – rail delays",
+        "coords": [
+          51.0,
+          10.3
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 25,
+        "city": "London",
+        "title": "Manifest Stage",
+        "coords": [
+          51.556,
+          -0.2796
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 26,
+        "city": "Berlin",
+        "title": "Underground water – Stralau",
+        "coords": [
+          52.494,
+          13.48
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 27,
+        "city": "Hamburg",
+        "title": "Barmbek-Süd urban potential",
+        "coords": [
+          53.583,
+          10.04
+        ],
+        "featured": true,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 28,
+        "city": "Istanbul",
+        "title": "Ferries – Kavuşmak",
+        "coords": [
+          41.0082,
+          28.9784
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 29,
+        "city": "Istanbul",
+        "title": "Raster",
+        "coords": [
+          41.0082,
+          28.9784
+        ],
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      },
+      {
+        "day": 30,
+        "city": "World",
+        "title": "Make your pen map",
+        "coords": null,
+        "featured": false,
+        "url": null,
+        "status": "TODO: repo URL"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "pp",
+      "no": "I",
+      "title": {
+        "en": "Professional Projects",
+        "de": "Berufliche Projekte"
+      },
+      "motto": {
+        "en": "Plan & lead.",
+        "de": "Planen & leiten."
+      },
+      "color": "sage"
+    },
+    {
+      "id": "gi",
+      "no": "II",
+      "title": {
+        "en": "Geospatial Intelligence",
+        "de": "Geodaten-Intelligenz"
+      },
+      "motto": {
+        "en": "Reveal & optimise.",
+        "de": "Sichtbar machen & optimieren."
+      },
+      "color": "slate"
+    },
+    {
+      "id": "dc",
+      "no": "III",
+      "title": {
+        "en": "Design Competitions",
+        "de": "Wettbewerbe"
+      },
+      "motto": {
+        "en": "Imagine & create.",
+        "de": "Entwerfen & gestalten."
+      },
+      "color": "sand"
+    }
+  ],
+  "projects_source": "Portfolio 2027 · Selected Works Index (25 projects)",
+  "archive": [
+    {
+      "title": "Climate Risk Intelligence",
+      "note": "Portfolio 2026 only – same as Unterschleißheim?"
+    },
+    {
+      "title": "GIS-Based Planning Scenario Platform",
+      "note": "Portfolio 2026 only – 35+ districts, 13 municipalities"
+    },
+    {
+      "title": "#BiSerinlikLazım – Blue-Green Cooling Corridor for Bayraklı",
+      "note": "Portfolio 2026 only"
+    }
+  ],
+  "scales": [
+    "street",
+    "square",
+    "district",
+    "city",
+    "region",
+    "watershed",
+    "nation",
+    "speculative"
+  ]
+}

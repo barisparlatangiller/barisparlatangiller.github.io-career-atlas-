@@ -1,0 +1,16 @@
+{
+  "name": "career-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Baris Parlatangiller · Urban Systems & Spatial Intelligence — career atlas (static site, GitHub Pages)",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "npx --yes http-server dist -p 4321 -c-1"
+  },
+  "devDependencies": {
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

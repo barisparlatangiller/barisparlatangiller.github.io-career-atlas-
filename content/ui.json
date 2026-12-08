@@ -1,0 +1,314 @@
+{
+  "meta_title": {
+    "en": "Bariş Parlatangiller · Urban Systems & Spatial Intelligence",
+    "de": "Bariş Parlatangiller · Urban Systems & Spatial Intelligence"
+  },
+  "meta_desc": {
+    "en": "Urban & regional planner and GIS specialist in Frankfurt am Main. Eight years of masterplans, regional strategies, climate analysis and spatial consulting across seven countries.",
+    "de": "Stadt- und Regionalplaner und GIS-Spezialist in Frankfurt am Main. Acht Jahre Masterpläne, Regionalstrategien, Klimaanalysen und räumliche Beratung in sieben Ländern."
+  },
+  "skip": {
+    "en": "Skip to content",
+    "de": "Zum Inhalt springen"
+  },
+  "nav_atlas": {
+    "en": "Atlas",
+    "de": "Atlas"
+  },
+  "nav_career": {
+    "en": "Career",
+    "de": "Laufbahn"
+  },
+  "nav_work": {
+    "en": "Work",
+    "de": "Projekte"
+  },
+  "nav_method": {
+    "en": "Method",
+    "de": "Methode"
+  },
+  "nav_cv": {
+    "en": "CV",
+    "de": "Lebenslauf"
+  },
+  "nav_contact": {
+    "en": "Contact",
+    "de": "Kontakt"
+  },
+  "kicker_statement": {
+    "en": "Professional statement",
+    "de": "Haltung"
+  },
+  "role_line": {
+    "en": "Senior Urban & Regional Planner · Geospatial Intelligence · Project Leadership",
+    "de": "Senior Stadt- & Regionalplaner · Geodaten-Intelligenz · Projektleitung"
+  },
+  "based": {
+    "en": "Frankfurt am Main · valid German work authorisation",
+    "de": "Frankfurt am Main · gültige Arbeitserlaubnis in Deutschland"
+  },
+  "cta_work": {
+    "en": "See 25 projects",
+    "de": "25 Projekte ansehen"
+  },
+  "cta_cv": {
+    "en": "Download CV",
+    "de": "Lebenslauf herunterladen"
+  },
+  "map_show": {
+    "en": "Show",
+    "de": "Zeigen"
+  },
+  "map_zoom": {
+    "en": "Zoom",
+    "de": "Ausschnitt"
+  },
+  "layer_career": {
+    "en": "Workplaces",
+    "de": "Arbeitsorte"
+  },
+  "layer_consult": {
+    "en": "Consulting",
+    "de": "Beratung"
+  },
+  "layer_pp": {
+    "en": "Professional projects",
+    "de": "Berufliche Projekte"
+  },
+  "layer_gi": {
+    "en": "Geospatial projects",
+    "de": "Geodaten-Projekte"
+  },
+  "layer_dc": {
+    "en": "Competitions",
+    "de": "Wettbewerbe"
+  },
+  "layer_dmc": {
+    "en": "#30DayMapChallenge",
+    "de": "#30DayMapChallenge"
+  },
+  "home_base": {
+    "en": "Home base",
+    "de": "Standort"
+  },
+  "z_all": {
+    "en": "All",
+    "de": "Alle"
+  },
+  "z_germany": {
+    "en": "Germany",
+    "de": "Deutschland"
+  },
+  "z_turkiye": {
+    "en": "Türkiye",
+    "de": "Türkei"
+  },
+  "z_izmir": {
+    "en": "İzmir",
+    "de": "İzmir"
+  },
+  "z_east": {
+    "en": "Caucasus & Gulf",
+    "de": "Kaukasus & Golf"
+  },
+  "map_hint": {
+    "en": "Select a dot to see what happened there.",
+    "de": "Wählen Sie einen Punkt, um zu sehen, was dort entstand."
+  },
+  "map_open": {
+    "en": "Open project",
+    "de": "Projekt öffnen"
+  },
+  "map_list": {
+    "en": "All places as a list",
+    "de": "Alle Orte als Liste"
+  },
+  "career_kicker": {
+    "en": "Career path · 2014 to today",
+    "de": "Laufbahn · 2014 bis heute"
+  },
+  "career_title_a": {
+    "en": "Career",
+    "de": "Laufbahn"
+  },
+  "career_title_b": {
+    "en": "& credentials",
+    "de": "& Qualifikationen"
+  },
+  "lens_label": {
+    "en": "View my career as",
+    "de": "Laufbahn ansehen als"
+  },
+  "today": {
+    "en": "today",
+    "de": "heute"
+  },
+  "engagements": {
+    "en": "Engagements",
+    "de": "Mandate"
+  },
+  "leg_lead": {
+    "en": "Leadership & project management",
+    "de": "Führung & Projektmanagement"
+  },
+  "leg_plan": {
+    "en": "Urban & regional planning",
+    "de": "Stadt- & Regionalplanung"
+  },
+  "leg_gis": {
+    "en": "GIS & data",
+    "de": "GIS & Daten"
+  },
+  "leg_edu": {
+    "en": "Education",
+    "de": "Ausbildung"
+  },
+  "work_kicker": {
+    "en": "Selected works index",
+    "de": "Werkverzeichnis"
+  },
+  "work_title_a": {
+    "en": "From street",
+    "de": "Von der Straße"
+  },
+  "work_title_b": {
+    "en": "to region.",
+    "de": "bis zur Region."
+  },
+  "projects": {
+    "en": "projects",
+    "de": "Projekte"
+  },
+  "method_kicker": {
+    "en": "How I work",
+    "de": "Arbeitsweise"
+  },
+  "method_title_a": {
+    "en": "From data",
+    "de": "Von Daten"
+  },
+  "method_title_b": {
+    "en": "to spatial experience.",
+    "de": "zum räumlichen Erlebnis."
+  },
+  "tools": {
+    "en": "Tools & technologies",
+    "de": "Werkzeuge & Technologien"
+  },
+  "edu_title": {
+    "en": "Education",
+    "de": "Ausbildung"
+  },
+  "lang_title": {
+    "en": "Languages",
+    "de": "Sprachen"
+  },
+  "awards_title": {
+    "en": "Awards & distinctions",
+    "de": "Auszeichnungen"
+  },
+  "dmc_kicker": {
+    "en": "Open-data series · November 2026",
+    "de": "Open-Data-Serie · November 2026"
+  },
+  "dmc_title": {
+    "en": "30 maps in 30 days.",
+    "de": "30 Karten in 30 Tagen."
+  },
+  "dmc_text": {
+    "en": "One map a day, built on open data and published as its own GitHub Pages site. Ten of them became Geospatial Intelligence projects above.",
+    "de": "Eine Karte pro Tag, auf Basis offener Daten und jeweils als eigene GitHub-Pages-Seite veröffentlicht. Zehn davon wurden zu Geodaten-Projekten oben."
+  },
+  "dmc_hub": {
+    "en": "Open the series",
+    "de": "Zur Serie"
+  },
+  "cv_kicker": {
+    "en": "Curriculum vitae",
+    "de": "Lebenslauf"
+  },
+  "cv_title": {
+    "en": "One career, three lenses.",
+    "de": "Eine Laufbahn, drei Perspektiven."
+  },
+  "cv_text": {
+    "en": "Choose the CV that fits your role. Each is the full career, weighted for that field.",
+    "de": "Wählen Sie den Lebenslauf, der zu Ihrer Stelle passt. Jeder zeigt die ganze Laufbahn, gewichtet für dieses Feld."
+  },
+  "cv_en": {
+    "en": "English PDF",
+    "de": "Englisch (PDF)"
+  },
+  "cv_de": {
+    "en": "German PDF",
+    "de": "Deutsch (PDF)"
+  },
+  "contact_a": {
+    "en": "Let's shape",
+    "de": "Lassen Sie uns"
+  },
+  "contact_b": {
+    "en": "resilient cities together.",
+    "de": "resiliente Städte gestalten."
+  },
+  "copy": {
+    "en": "Copy",
+    "de": "Kopieren"
+  },
+  "copied": {
+    "en": "Copied",
+    "de": "Kopiert"
+  },
+  "back": {
+    "en": "All projects",
+    "de": "Alle Projekte"
+  },
+  "prev": {
+    "en": "Previous",
+    "de": "Zurück"
+  },
+  "next": {
+    "en": "Next",
+    "de": "Weiter"
+  },
+  "location": {
+    "en": "Location",
+    "de": "Ort"
+  },
+  "scale": {
+    "en": "Scale",
+    "de": "Maßstab"
+  },
+  "context": {
+    "en": "Context",
+    "de": "Kontext"
+  },
+  "section": {
+    "en": "Section",
+    "de": "Abschnitt"
+  },
+  "board": {
+    "en": "Technical board",
+    "de": "Technisches Board"
+  },
+  "full_res": {
+    "en": "Open full size",
+    "de": "In voller Größe öffnen"
+  },
+  "live_site": {
+    "en": "Open the live map",
+    "de": "Zur interaktiven Karte"
+  },
+  "footer": {
+    "en": "All facts as stated in my CV and portfolio. Built as a static site; no tracking.",
+    "de": "Alle Angaben laut Lebenslauf und Portfolio. Statische Website, ohne Tracking."
+  },
+  "map_career": {
+    "en": "See in career",
+    "de": "In der Laufbahn ansehen"
+  },
+  "map_ext": {
+    "en": "Open the map",
+    "de": "Karte öffnen"
+  }
+}
