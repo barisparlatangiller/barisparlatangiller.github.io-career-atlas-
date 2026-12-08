@@ -32,7 +32,7 @@
       c.setAttribute('cy', (+c.dataset.by + c.dataset.oy * u * grow).toFixed(1));
     });
     $$('.home circle', svg).forEach((c, i) => c.setAttribute('r', ((i ? 3.6 : 9.5) * grow * u).toFixed(2)));
-    $$('.lb', svg).forEach(t => { const dir = t.getAttribute('text-anchor') === 'end' ? -1 : 1; t.setAttribute('dx', (dir * 10 * u).toFixed(1)); t.setAttribute('dy', (-7 * u).toFixed(1)); });
+    $$('.lb', svg).forEach(t => { const an = t.getAttribute('text-anchor'), dir = an === 'end' ? -1 : an === 'middle' ? 0 : 1, below = t.classList.contains('lb-below'); t.setAttribute('dx', (dir * 10 * u).toFixed(1)); t.setAttribute('dy', ((below ? 22 : -7) * u).toFixed(1)); });
   }
   function zoomTo(target) {
     const from = vb.slice(), t0 = performance.now(), dur = reduce ? 0 : 650;

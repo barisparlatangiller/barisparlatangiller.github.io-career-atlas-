@@ -696,8 +696,8 @@
       },
       "case_study": {
         "role": {
-          "en": "Senior GIS Expert – Urban Planner at mahl.gebhard.konzepte (10/2024–05/2025). Led the GIS and analytical workstream: analysis maps, indicators, map packages and 3D outputs for design development.",
-          "de": "Senior GIS-Experte – Stadtplaner bei mahl.gebhard.konzepte (10/2024–05/2025). Leitung des GIS- und Analyse-Arbeitspakets: Analysekarten, Indikatoren, Kartenpakete und 3D-Darstellungen für die Entwurfsentwicklung."
+          "en": "Senior GIS Expert – Urban Planner at Mahl Gebhard Konzepte (10/2024–05/2025). Led the GIS and analytical workstream: analysis maps, indicators, map packages and 3D outputs for design development.",
+          "de": "Senior GIS-Experte – Stadtplaner bei Mahl Gebhard Konzepte (10/2024–05/2025). Leitung des GIS- und Analyse-Arbeitspakets: Analysekarten, Indikatoren, Kartenpakete und 3D-Darstellungen für die Entwurfsentwicklung."
         },
         "lead": {
           "en": "How green is the town, who can reach it, and where does it heat up? A town-wide strengths–weaknesses analysis that leads, step by step, to concrete measures in the street.",
@@ -710,7 +710,10 @@
         "source": "Text from the project plate (Portfolio 2027)"
       },
       "status": "case study from plate",
-      "place": "Unterschleißheim, Germany"
+      "place": {
+        "en": "Unterschleißheim, Germany",
+        "de": "Unterschleißheim, Deutschland"
+      }
     },
     {
       "id": "pp02",
@@ -748,7 +751,10 @@
         "source": "Text from the project plate (Portfolio 2027)"
       },
       "status": "case study from plate",
-      "place": "Baku, Azerbaijan"
+      "place": {
+        "en": "Baku, Azerbaijan",
+        "de": "Baku, Aserbaidschan"
+      }
     },
     {
       "id": "pp03",
@@ -782,7 +788,10 @@
         "source": "Text from the project plate (Portfolio 2027)"
       },
       "status": "case study from plate",
-      "place": "Nizwa, Oman"
+      "place": {
+        "en": "Nizwa, Oman",
+        "de": "Nizwa, Oman"
+      }
     },
     {
       "id": "pp04",
@@ -816,7 +825,10 @@
         "source": "Text from the project plate (Portfolio 2027)"
       },
       "status": "case study from plate",
-      "place": "Wadi Andam Halfayn, Oman"
+      "place": {
+        "en": "Wadi Andam Halfayn, Oman",
+        "de": "Wadi Andam Halfayn, Oman"
+      }
     },
     {
       "id": "pp05",
@@ -850,7 +862,10 @@
         "source": "Text from the project plate (Portfolio 2027)"
       },
       "status": "case study from plate",
-      "place": "Istanbul, Türkiye"
+      "place": {
+        "en": "Istanbul, Türkiye",
+        "de": "Istanbul, Türkei"
+      }
     },
     {
       "id": "gi01",
@@ -896,7 +911,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Frankfurt am Main"
+      "place": {
+        "en": "Frankfurt am Main",
+        "de": "Frankfurt am Main"
+      }
     },
     {
       "id": "gi02",
@@ -923,10 +941,6 @@
           "en": "Can a squirrel cross Hamburg without touching the ground? A connectivity network of 228,091 street-tree crowns.",
           "de": "Kann ein Eichhörnchen Hamburg durchqueren, ohne den Boden zu berühren? Ein Konnektivitätsnetz aus 228.091 Straßenbaumkronen."
         },
-        "question": {
-          "en": "Can a squirrel cross Hamburg without touching the ground, jumping only between street-tree crowns and green areas, and where would a single new tree make the biggest difference?",
-          "de": "Kann ein Eichhörnchen Hamburg durchqueren, indem es nur zwischen Straßenbaumkronen und Grünflächen springt – und wo würde ein einziger neuer Baum am meisten bewirken?"
-        },
         "overview": {
           "en": "A network analysis of Hamburg’s street-tree canopy. Every registered street tree becomes a crown with its recorded diameter; crowns that touch, or sit close enough to jump between, are linked. Parks, cemeteries and allotments are safe islands, everything else is lava. The web map recomputes the network live as trees are planted or removed.",
           "de": "Eine Netzwerkanalyse des Hamburger Straßenbaum-Kronendachs. Jeder erfasste Straßenbaum wird zur Krone mit seinem gemessenen Durchmesser; Kronen, die sich berühren oder nah genug für einen Sprung sind, werden verbunden. Parks, Friedhöfe und Kleingärten sind sichere Inseln, alles andere ist Lava. Die Webkarte berechnet das Netz live neu, wenn Bäume gepflanzt oder entfernt werden."
@@ -942,7 +956,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Hamburg"
+      "place": {
+        "en": "Hamburg",
+        "de": "Hamburg"
+      }
     },
     {
       "id": "gi03",
@@ -988,7 +1005,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Hamburg-Barmbek"
+      "place": {
+        "en": "Hamburg-Barmbek",
+        "de": "Hamburg-Barmbek"
+      }
     },
     {
       "id": "gi04",
@@ -1015,10 +1035,6 @@
           "en": "How far below Stralau’s streets and buildings does the groundwater lie, and how high can it rise? A 2 × 2 km 3D block of Berlin.",
           "de": "Wie tief unter Stralaus Straßen und Gebäuden liegt das Grundwasser, und wie hoch kann es steigen? Ein 3D-Block von 2 × 2 km in Berlin."
         },
-        "question": {
-          "en": "How far below Stralau’s streets and buildings does the groundwater lie, and how high can it rise?",
-          "de": "Wie tief unter Stralaus Straßen und Gebäuden liegt das Grundwasser, und wie hoch kann es steigen?"
-        },
         "overview": {
           "en": "An interactive 3D block of Rummelsburger Bucht and the Stralau peninsula with the groundwater shown as a second surface under the city. Four chapters: the visible city, the invisible water, a cut through the peninsula, and the highest groundwater level to expect.",
           "de": "Ein interaktiver 3D-Block der Rummelsburger Bucht und der Halbinsel Stralau, in dem das Grundwasser als zweite Oberfläche unter der Stadt erscheint. Vier Kapitel: die sichtbare Stadt, das unsichtbare Wasser, ein Schnitt durch die Halbinsel und der höchste zu erwartende Grundwasserstand."
@@ -1034,7 +1050,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Berlin-Stralau"
+      "place": {
+        "en": "Berlin-Stralau",
+        "de": "Berlin-Stralau"
+      }
     },
     {
       "id": "gi05",
@@ -1061,10 +1080,6 @@
           "en": "How far does a delay travel through Germany's long-distance rail network? Timetable, the real Monday and what-if closures.",
           "de": "Wie weit reist eine Verspätung durch Deutschlands Fernverkehrsnetz? Fahrplan, der reale Montag und Was-wäre-wenn-Sperrungen."
         },
-        "question": {
-          "en": "Plan, the real day and what if: how far does a delay travel through Germany's long-distance rail network?",
-          "de": "Fahrplan, realer Tag und Was-wäre-wenn: Wie weit reist eine Verspätung durch Deutschlands Fernverkehrsnetz?"
-        },
         "overview": {
           "en": "An animated map of all 841 long-distance trains in Germany on Monday 23 November 2026, 06:00-18:00, at 432 stations. Three modes: PLAN (the timetable), IST (that day’s real delays) and WHAT IF: close Köln Hbf, Frankfurt (Main) Hbf, Hannover Hbf and/or the Köln—Rhein/Main high-speed line for one hour, alone or in any of 16 combinations.",
           "de": "Eine animierte Karte aller 841 Fernzüge in Deutschland am Montag, 23. November 2026, 06:00–18:00, an 432 Bahnhöfen. Drei Modi: PLAN (der Fahrplan), IST (die realen Verspätungen des Tages) und WAS WÄRE WENN: Köln Hbf, Frankfurt (Main) Hbf, Hannover Hbf und/oder die Schnellfahrstrecke Köln–Rhein/Main für eine Stunde sperren, einzeln oder in 16 Kombinationen."
@@ -1080,7 +1095,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Germany"
+      "place": {
+        "en": "Germany",
+        "de": "Deutschland"
+      }
     },
     {
       "id": "gi06",
@@ -1107,10 +1125,6 @@
           "en": "Where does cold night air flow and collect in Koblenz’s valleys, and which homes sit inside the lake you cannot see?",
           "de": "Wo fließt kalte Nachtluft in Koblenz' Tälern und wo sammelt sie sich – und welche Wohnungen liegen in dem See, den man nicht sieht?"
         },
-        "question": {
-          "en": "Where does cold night air flow and collect in Koblenz’s valleys, and which homes sit inside the invisible lake?",
-          "de": "Wo fließt kalte Nachtluft in Koblenz' Tälern und wo sammelt sie sich, und welche Wohnungen liegen im unsichtbaren See?"
-        },
         "overview": {
           "en": "Two hours after sunset, cold air drains off the Hunsrück and the Westerwald and pools in the Rhine and Moselle valleys. Koblenz sits at the bottom of a lake you cannot see. A 3D map makes it visible: the modelled cold-air layer over the terrain, its flow as moving particles, LoD2 buildings and the satellite night temperature.",
           "de": "Zwei Stunden nach Sonnenuntergang fließt kalte Luft von Hunsrück und Westerwald ab und sammelt sich in Rhein- und Moseltal. Koblenz liegt am Grund eines Sees, den man nicht sieht. Eine 3D-Karte macht ihn sichtbar: die modellierte Kaltluftschicht über dem Gelände, ihr Abfluss als bewegte Partikel, LoD2-Gebäude und die nächtliche Satelliten-Oberflächentemperatur."
@@ -1126,7 +1140,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Koblenz"
+      "place": {
+        "en": "Koblenz",
+        "de": "Koblenz"
+      }
     },
     {
       "id": "gi07",
@@ -1172,7 +1189,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Istanbul"
+      "place": {
+        "en": "Istanbul",
+        "de": "Istanbul"
+      }
     },
     {
       "id": "gi08",
@@ -1199,10 +1219,6 @@
           "en": "How hot does it feel on Frankfurt’s public squares in a heatwave, and where would design help most? SOLWEIG at 1 m, hour by hour.",
           "de": "Wie heiß fühlt es sich auf Frankfurts Plätzen bei einer Hitzewelle an, und wo würde Gestaltung am meisten helfen? SOLWEIG mit 1 m Auflösung, Stunde für Stunde."
         },
-        "question": {
-          "en": "How hot does it feel on Frankfurt’s public squares during a heatwave, and where would design (trees, surfaces) help most?",
-          "de": "Wie heiß fühlt es sich auf Frankfurts öffentlichen Plätzen während einer Hitzewelle an, und wo würde Gestaltung (Bäume, Oberflächen) am meisten helfen?"
-        },
         "overview": {
           "en": "An independent research project that simulates outdoor thermal comfort on 24 squares of Frankfurt’s Altstadt and Innenstadt at 1 m × 1 m, hour by hour, with the physically based radiation model SOLWEIG (UMEP), for the 24–28 June 2026 heatwave (DWD Frankfurt: up to 40.8 °C, five tropical nights in a row).",
           "de": "Ein unabhängiges Forschungsprojekt, das den thermischen Komfort im Freien auf 24 Plätzen der Frankfurter Alt- und Innenstadt mit 1 m × 1 m Auflösung stündlich simuliert – mit dem physikalisch basierten Strahlungsmodell SOLWEIG (UMEP) für die Hitzewelle vom 24.–28. Juni 2026 (DWD Frankfurt: bis 40,8 °C, fünf Tropennächte in Folge)."
@@ -1219,7 +1235,10 @@
       },
       "status": "case study from board",
       "link": "https://barisparlatangiller.github.io/Urban-Heat-Stress---Frankfurt-Platz/",
-      "place": "Frankfurt am Main"
+      "place": {
+        "en": "Frankfurt am Main",
+        "de": "Frankfurt am Main"
+      }
     },
     {
       "id": "gi09",
@@ -1265,7 +1284,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "İzmir"
+      "place": {
+        "en": "İzmir",
+        "de": "İzmir"
+      }
     },
     {
       "id": "gi10",
@@ -1311,7 +1333,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "Berlin-Neukölln"
+      "place": {
+        "en": "Berlin-Neukölln",
+        "de": "Berlin-Neukölln"
+      }
     },
     {
       "id": "gi11",
@@ -1357,7 +1382,10 @@
         "source": "Text from the project's technical board (Portfolio 2027); DE by translation – data/limitations kept in English"
       },
       "status": "case study from board",
-      "place": "London"
+      "place": {
+        "en": "London",
+        "de": "London"
+      }
     },
     {
       "id": "dc01",
@@ -1386,7 +1414,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board)",
-      "place": "Kayaköy, Türkiye"
+      "place": {
+        "en": "Kayaköy, Türkiye",
+        "de": "Kayaköy, Türkei"
+      }
     },
     {
       "id": "dc02",
@@ -1415,7 +1446,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board)",
-      "place": "Tbilisi, Georgia"
+      "place": {
+        "en": "Tbilisi, Georgia",
+        "de": "Tiflis, Georgien"
+      }
     },
     {
       "id": "dc03",
@@ -1470,7 +1504,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board)",
-      "place": "İzmir"
+      "place": {
+        "en": "İzmir",
+        "de": "İzmir"
+      }
     },
     {
       "id": "dc05",
@@ -1496,7 +1533,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board); location unknown",
-      "place": "Mars"
+      "place": {
+        "en": "Mars",
+        "de": "Mars"
+      }
     },
     {
       "id": "dc06",
@@ -1525,7 +1565,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board)",
-      "place": "Valencia"
+      "place": {
+        "en": "Valencia",
+        "de": "Valencia"
+      }
     },
     {
       "id": "dc07",
@@ -1580,7 +1623,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board)",
-      "place": "Frankfurt am Main"
+      "place": {
+        "en": "Frankfurt am Main",
+        "de": "Frankfurt am Main"
+      }
     },
     {
       "id": "dc09",
@@ -1609,7 +1655,10 @@
         "evidence": null
       },
       "status": "needs_content (case-study text from the A3 board)",
-      "place": "İzmir"
+      "place": {
+        "en": "İzmir",
+        "de": "İzmir"
+      }
     }
   ],
   "series": {

@@ -112,8 +112,8 @@
     "de": "Kaukasus & Golf"
   },
   "map_hint": {
-    "en": "Select a dot to see what happened there.",
-    "de": "Wählen Sie einen Punkt, um zu sehen, was dort entstand."
+    "en": "Select a dot to see what happened there, or open the list below.",
+    "de": "Wählen Sie einen Punkt oder öffnen Sie die Liste unten."
   },
   "map_open": {
     "en": "Open project",

@@ -79,14 +79,14 @@ export function atlasSVG(markers, { idPrefix = 'a' } = {}) {
   const [hx, hy] = P([50.1109, 8.6821]);
   s += `<g class="home" aria-hidden="true"><circle cx="${hx}" cy="${hy}" r="13"/><circle class="core" cx="${hx}" cy="${hy}" r="5"/></g>`;
   const labels = [['Frankfurt', [50.11, 8.68], -1, 'base'], ['Hamburg', [53.55, 9.99], 1], ['Berlin', [52.52, 13.40], 1], [['Munich', 'München'], [48.14, 11.58], 1],
-    ['Koblenz', [50.36, 7.59], -1, 'minor'], ['Leipzig', [51.34, 12.37], 1, 'minor'], ['Unterschleißheim', [48.28, 11.58], -1, 'minor'], ['London', [51.51, -0.13], -1], ['Valencia', [39.47, -0.38], 1], ['İzmir', [38.42, 27.14], -1], [['Tbilisi', 'Tiflis'], [41.72, 44.80], -1],
+    ['Koblenz', [50.36, 7.59], -1, 'minor'], ['Leipzig', [51.34, 12.37], 1, 'minor'], ['Unterschleißheim', [48.28, 11.58], -1, 'minor'], ['London', [51.51, -0.13], -1], ['Valencia', [39.47, -0.38], 1], ['İzmir', [38.42, 27.14], 0, 'below'], [['Tbilisi', 'Tiflis'], [41.72, 44.80], -1],
     ['Istanbul', [41.01, 28.98], 1], ['Kayaköy', [36.58, 29.09], 1], ['Baku', [40.41, 49.87], 1], ['Nizwa', [22.93, 57.53], -1],
     ['Torbalı', [38.155, 27.362], 1, 'minor'], ['Bornova', [38.46, 27.216], 1, 'minor'], ['Bostanlı', [38.457, 27.096], -1, 'minor']];
   s += '<g class="labels" aria-hidden="true">';
   for (const [n, c, dir, k] of labels) {
     const [x, y] = P(c);
     const [en, de] = Array.isArray(n) ? n : [n, n];
-    s += `<text class="lb${k ? ' lb-' + k : ''}" x="${x}" y="${y}" dx="${dir * 20}" dy="-14" text-anchor="${dir > 0 ? 'start' : 'end'}"${en !== de ? ` data-en="${en}" data-de="${de}"` : ''}>${en}</text>`;
+    s += `<text class="lb${k ? ' lb-' + k : ''}" x="${x}" y="${y}" dx="${dir * 20}" dy="${k === 'below' ? 34 : -14}" text-anchor="${dir > 0 ? 'start' : dir < 0 ? 'end' : 'middle'}"${en !== de ? ` data-en="${en}" data-de="${de}"` : ''}>${en}</text>`;
   }
   s += '</g></svg>';
   return s;
